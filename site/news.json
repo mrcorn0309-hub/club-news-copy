@@ -1,0 +1,792 @@
+{
+ "date": "2026-12-07",
+ "facts": [
+  {
+   "claim": "美國 11 月非農就業減少 6,000 人，失業率 4.0%（勞工統計局 12/4 公布）",
+   "sources": [
+    "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+    "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+   ],
+   "official": true
+  },
+  {
+   "claim": "經濟學家預期 11 月非農增加 90,000 人",
+   "sources": [
+    "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
+    "https://www.ibtimes.co.uk/us-employers-cut-jobs-november-labour-market-slowdown-1836798"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/4（週五）收盤大跌：那斯達克約跌 2.4%，標普 500 約跌 1.47%",
+   "sources": [
+    "https://thecircuitry.to/article/sp-500-falls-147-to-729707-as-nasdaq-drops-237-on-ai-selloff-mx9i33ec",
+    "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/4 約跌 8%，AI 與晶片股遭拋售",
+   "sources": [
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-2-4-as-nvidia-slides-7-8-s-p-500",
+    "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/3（週四）收盤漲跌互見：那斯達克約漲 0.3%，標普 500 小漲不到 0.1%，道瓊約跌 0.2%",
+   "sources": [
+    "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+    "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/3 收盤小跌，盤中一度跌幅較大；黃仁勳當天出席參議院聽證會，議員追問晶片是否流入中國",
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
+    "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+   ],
+   "official": false
+  },
+  {
+   "claim": "比特幣 12/3 一度跌破 51,000，24 小時跌幅約 15%，是 2024 年 8 月以來的低點",
+   "sources": [
+    "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+    "https://financefeeds.com/bitcoin-plunges-below-51000-as-cryptography-warnings-trigger-2-billion-liquidation-wave/",
+    "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，比特幣重挫與美國國安局（NSA）呼籲加快轉向後量子密碼學的警告有關；該警告沒有點名任何區塊鏈",
+   "sources": [
+    "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+    "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+   ],
+   "official": false
+  },
+  {
+   "claim": "比特幣 11 月整月下跌約四分之一，是 2022 年以來最差的一個月",
+   "sources": [
+    "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+    "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/2（週三）收盤漲跌互見：道瓊約漲 0.63%，那斯達克約跌 0.45%，標普 500 約跌 0.04%",
+   "sources": [
+    "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/",
+    "https://www.investing.com/news/stock-markets-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-063-5062652",
+    "https://tvnewscheck.com/business/article/dow-adds-322-nasdaq-drops-111-sp-500-slips-3/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/2 收盤約跌 3%，是那斯達克走弱的主因",
+   "sources": [
+    "https://finwire.io/news/stock-markets-news/nasdaq-falls-as-nvidia-drops-3-dow-extends-winning-streak-to-seven-days",
+    "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/1（週二）收盤全面上漲：那斯達克約漲 1.31%、標普 500 約漲 0.8%、道瓊約漲 0.2%，輝達等晶片股續反彈",
+   "sources": [
+    "https://hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417105/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87111%E9%BB%9E-%E7%B4%8D%E6%8C%87%E6%BC%B21-31-nvidia%E6%BC%B22-7",
+    "https://www.fx168news.com/express/fastnews/1478342",
+    "https://news.cnyes.com/news/id/6677098"
+   ],
+   "official": false
+  },
+  {
+   "claim": "聯準會 12/8（週二）至 12/9 召開 FOMC 會議（聯準會官方日程）",
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   ],
+   "official": true
+  },
+  {
+   "claim": "美國 11 月 CPI 在 12/10（週四）美東 8:30 公布，換算台灣時間是 12/10 晚上 9:30（美國勞工統計局公布日程）",
+   "sources": [
+    "https://www.bls.gov/schedule/news_release/cpi.htm"
+   ],
+   "official": true
+  }
+ ],
+ "sources": [
+  {
+   "title": "Employment Situation 2026 M11（BLS）",
+   "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  },
+  {
+   "title": "S&P 500 falls 1.47% to 7,297.07 as Nasdaq drops 2.37%（The Circuitry）",
+   "url": "https://thecircuitry.to/article/sp-500-falls-147-to-729707-as-nasdaq-drops-237-on-ai-selloff-mx9i33ec"
+  },
+  {
+   "title": "Nasdaq falls 2.4% as Nvidia plunges 8%（Invezz）",
+   "url": "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/"
+  },
+  {
+   "title": "Nasdaq drops 2.4% as Nvidia slides 7.8%（Around Prague）",
+   "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-2-4-as-nvidia-slides-7-8-s-p-500"
+  },
+  {
+   "title": "U.S. job market cools in November（HousingWire）",
+   "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+  },
+  {
+   "title": "Stock Market Today, Dec. 3（Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "title": "Nasdaq leads mixed US stock close as Nvidia slips（InvestingLive）",
+   "url": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+  },
+  {
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO（Free Malaysia Today）",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+  },
+  {
+   "title": "Bitcoin plunges 15%（The Block）",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+  },
+  {
+   "title": "Bitcoin Drops 15% Below $51K（FinanceFeeds）",
+   "url": "https://financefeeds.com/bitcoin-plunges-below-51000-as-cryptography-warnings-trigger-2-billion-liquidation-wave/"
+  },
+  {
+   "title": "Bitcoin Crashes to Two-Year Low（Decrypt）",
+   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
+  },
+  {
+   "title": "Bitcoin slid on a cryptography warning（CoinDesk）",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+  },
+  {
+   "title": "US stocks close mixed as Dow rises and Nasdaq slips（InvestingLive）",
+   "url": "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/"
+  },
+  {
+   "title": "U.S. stocks mixed at close of trade（Investing.com）",
+   "url": "https://www.investing.com/news/stock-markets-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-063-5062652"
+  },
+  {
+   "title": "Dow Adds 322, Nasdaq Drops 111, S&P 500 Slips 3（TV News Check）",
+   "url": "https://tvnewscheck.com/business/article/dow-adds-322-nasdaq-drops-111-sp-500-slips-3/"
+  },
+  {
+   "title": "Senate Banking panel sets Huang testimony for Dec. 3（The Hill）",
+   "url": "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/"
+  },
+  {
+   "title": "美股｜道指收市升111點 納指漲1.31%（香港01）",
+   "url": "https://hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417105/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87111%E9%BB%9E-%E7%B4%8D%E6%8C%87%E6%BC%B21-31-nvidia%E6%BC%B22-7"
+  },
+  {
+   "title": "道指、標普500、納指12月1日收盤（FX168）",
+   "url": "https://www.fx168news.com/express/fastnews/1478342"
+  },
+  {
+   "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6677098"
+  },
+  {
+   "title": "Wall Street Closes Higher as Nasdaq Leads Monday Market Gains（NBC Palm Springs）",
+   "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains"
+  },
+  {
+   "title": "Nasdaq gains over 1% at close on 30th November（Dimsum Daily）",
+   "url": "https://www.dimsumdaily.hk/nasdaq-gains-over-1-at-close-on-30th-november-but-ends-month-in-negative-territory/"
+  },
+  {
+   "title": "BLS 2026 年 12 月發布日程：Employment Situation for November 2026（美國勞工統計局）",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "title": "Meeting calendars：2026 FOMC Meetings（聯準會）",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "BLS CPI 公布日程（美國勞工統計局）",
+   "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  }
+ ],
+ "stories": [
+  {
+   "id": "close-1204",
+   "title": "12/4 非農意外轉負＋AI 股拋售，那指約跌 2.4%、輝達約跌 8%",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/4 非農爆冷，AI 股跟著崩",
+      "🔥週五收盤：那指一天約跌 2.4%",
+      "📌數據差、科技股又殺，這天不好過"
+     ],
+     "fact": [
+      "12/4（週五）重點\n非農 11 月 -6,000，市場預期 +90,000\n那斯達克約跌 2.4%\n標普 500 約跌 1.47%\n輝達約跌 8%",
+      "美國 11 月非農 就業減少 6,000 人，失業率 4.0%；當天那斯達克約跌 2.4%、標普 500 約跌 1.47%",
+      "媒體報導，AI 與晶片股 12/4 遭到拋售，輝達約跌 8%，費半指數也大跌"
+     ],
+     "take": [
+      "結論：數據差加科技股殺，風控先看，不要硬接。收工下課",
+      "結論：一天大跌不代表什麼，也不代表沒事，倉位自己檢查，分享給有緣人",
+      "結論：週末先把部位看一遍，下週還有聯準會和 CPI",
+      "結論：不抄底、不亂猜，規則照走"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/4 這天，風突然變大",
+      "非農加 AI 股一起殺，吊車司機看到這種風就收臂",
+      "週五收盤，荷重的人要睡不著了"
+     ],
+     "fact": [
+      "12/4 美國 11 月非農減少 6,000 人，預期是增加 90,000 人",
+      "12/4 那斯達克約跌 2.4%，標普 500 約跌 1.47%，輝達約跌 8%"
+     ],
+     "take": [
+      "風大不吊，這是規則\n不上頭、不盯盤、不焦慮",
+      "以前跌一天就想攤平，現在照規則，你不會我教你",
+      "荷重沒超載的人，週末睡得著\n超載的人，先把支腳檢查一遍",
+      "下週 12/8-9 聯準會、12/10 CPI，風還不會停"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/4 非農爆冷📅",
+      "週五收盤 科技股大跌📉",
+      "數據加 AI 股 雙殺🧐"
+     ],
+     "fact": [
+      "非農 11 月 -6,000📉\n預期是 +90,000🧐\n失業率 4.0%📅",
+      "12/4 那斯達克約跌 2.4%📉\n標普 500 約跌 1.47%📉\n輝達約跌 8%🔥"
+     ],
+     "take": [
+      "我們的策略是大波動不追 先看規則👊",
+      "週末先檢查倉位 下週還有聯準會和 CPI📅",
+      "一天的大跌 不改變我們的節奏😎",
+      "行情急殺的時候 手上輕一點🧐"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "12/4 非農結果出來，上班族週末先看這個",
+      "週五美股大跌，不用急著週末就做決定",
+      "12/4 美股收盤，新手先別慌"
+     ],
+     "fact": [
+      "美國 11 月非農意外減少 6,000 人（預期增加 90,000 人），失業率 4.0%",
+      "12/4 那斯達克約跌 2.4%、標普 500 約跌 1.47%，輝達約跌 8%"
+     ],
+     "take": [
+      "以前玩台股，遇到大跌就想馬上動\n轉戰外匯後學會先停一下",
+      "新手別在大跌後的週末衝動改計畫\n下週 12/8-9 聯準會、12/10 CPI 再看",
+      "一天的跌幅不代表趨勢\n但倉位太重的人要檢查",
+      "你週末有打算先看一遍自己的部位嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/4 這張電流表，直接爆表",
+      "週五美股大跌，我週末先去查漏",
+      "非農加 AI 股一起殺，壓縮機超載跳電就是這種感覺"
+     ],
+     "fact": [
+      "美國 11 月非農 12/4 公布，減少 6,000 人，市場原本預期增加 90,000 人",
+      "週五收盤，輝達約跌 8%，那斯達克約跌 2.4%，標普 500 約跌 1.47%"
+     ],
+     "take": [
+      "做過兩年加密和外匯，載浮載沉的人都懂\n大跌那天最怕的是倉位太重",
+      "壓縮機超載會跳電\n倉位超載也是，先卸一點再說",
+      "我跑車遇到亂路也不硬衝\n大波動的日子，空車比較安全",
+      "你週末有檢查倉位了嗎？我先檢查"
+     ]
+    }
+   }
+  },
+  {
+   "id": "week-1207",
+   "title": "週一預告：明天 12/8 聯準會開會、12/10 CPI 登場",
+   "by": {
+    "hundan": {
+     "open": [
+      "📌週一了，這週的大日子再確認一次",
+      "🚨新的一週開始，大事就在前面排隊",
+      "🔥行事曆攤開，這週先看兩個日子"
+     ],
+     "fact": [
+      "週二 12/8 聯準會 FOMC 開始，12/9 結束\n12/10（週四）台灣時間晚上 9:30 公布美國 11 月 CPI",
+      "FOMC 12/8-9 兩天會期，CPI 排在 12/10 晚上 9:30，一個接一個",
+      "12/8-9 聯準會開會，12/10（週四）CPI 接著來"
+     ],
+     "take": [
+      "結論：大日子前倉位別重，輕裝上陣。收工下課",
+      "結論：開盤前想清楚，才不會亂。分享給有緣人",
+      "結論：不賭結果，只守規則",
+      "結論：行事曆比預測有用"
+     ]
+    },
+    "chen": {
+     "open": [
+      "週一開工前，吊車司機先看這週天氣",
+      "新的一週，先看風向再開工",
+      "排這週工單，大日子先圈起來"
+     ],
+     "fact": [
+      "這週二 12/8 聯準會開始開會，12/10 晚上 9:30 美國 11 月 CPI 公布",
+      "FOMC 在 12/8-9，CPI 在 12/10（週四），都排在這一週"
+     ],
+     "take": [
+      "風大的日子荷重減半\n不上頭、不盯盤、不焦慮",
+      "以前大事當前我照樣滿載，現在支腳沒打好就不吊，你不會我教你",
+      "日程都知道了，倉位先收輕一點\n超載才是真正的風險",
+      "風向沒明朗，寧可停吊"
+     ]
+    },
+    "hao": {
+     "open": [
+      "週一先看行事曆📅",
+      "這週的主角是聯準會🧐",
+      "CPI 排在週四🔥"
+     ],
+     "fact": [
+      "週二 12/8 FOMC 開場📅\n12/9 會期結束🧐\n12/10 晚上 9:30 CPI📈",
+      "12/8-9 聯準會開會📅\n12/10（週四）接著公布 CPI👊"
+     ],
+     "take": [
+      "我們的策略是大事前 手上先收輕👊",
+      "日子都標好 心就不慌😎",
+      "不猜結果 規則先守住🧐",
+      "數據日前後 少動一點🔥"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族朋友，週一出門前先掃一眼這週行程",
+      "新手朋友，這週有兩件大事要記起來",
+      "週一一早，先把這週的重點日子排好"
+     ],
+     "fact": [
+      "這週重點：12/8-9 聯準會開會，12/10 晚上 9:30 公布美國 11 月 CPI",
+      "聯準會在 12/8-9 開會，12/10（週四）CPI 隨後登場"
+     ],
+     "take": [
+      "以前玩台股也知道大事前後波動大\n外匯一樣，止損先設好比較安心",
+      "新手最容易在這種日子追高殺低\n放輕一點，不用硬上",
+      "上班已經夠累了\n知道日子就好，不用盯盤",
+      "如果手上有部位，你想好這週要怎麼處理了嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "這週的行事曆，我先貼在冰箱門上",
+      "空調師傅週一出門前也先看天氣，行情一樣",
+      "12/10 的 CPI，我先圈起來"
+     ],
+     "fact": [
+      "12/8-9 聯準會開會，12/10 晚上 9:30 美國 11 月 CPI 公布",
+      "這週重頭戲：12/8-9 的聯準會，和 12/10（週四）的 CPI"
+     ],
+     "take": [
+      "做過兩年加密和外匯，載浮載沉的人都懂\n大事前部位一重，壓縮機超載跳電就是一瞬間",
+      "爬梯子要綁安全繩\n數據日前，止損就是那條繩子",
+      "計程車遇到大塞車也不硬繞路\n日子到了就先停一下",
+      "這週你打算先看還是先出手？我自己先看"
+     ]
+    }
+   }
+  },
+  {
+   "id": "btc-1203",
+   "title": "12/3 比特幣重挫跌破 51,000，24 小時約跌 15%",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/3 幣圈一天殺到兩年低點",
+      "🔥比特幣又被砍一刀",
+      "📌12/3 比特幣單日大跳水，先看清楚再說"
+     ],
+     "fact": [
+      "12/3（週四）\n比特幣一度跌破 51,000\n24 小時跌幅約 15%\n2024 年 8 月以來的低點",
+      "比特幣 12/3 一度跌破 51,000，單日約跌 15%，11 月整月已經跌掉約四分之一",
+      "媒體報導，美國國安局呼籲加快轉向後量子密碼學，市場把這件事和重挫連在一起；警告本身沒點名任何區塊鏈"
+     ],
+     "take": [
+      "結論：消息一來整個盤都會晃，倉位別重。收工下課",
+      "結論：跌得快的時候，最貴的是手癢。分享給有緣人",
+      "結論：原因還沒搞清楚前，不追也不抄，風控照做",
+      "結論：看熱鬧可以，上頭不行"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/3 比特幣一天掉這麼多，吊車司機看了也要停手",
+      "風一下變大，吊臂先收",
+      "這種行情，我以前一定衝進去"
+     ],
+     "fact": [
+      "比特幣 12/3 一度跌破 51,000，24 小時約跌 15%，已是 2024 年 8 月以來低點",
+      "11 月比特幣整月跌了約四分之一，12/3 又補一刀"
+     ],
+     "take": [
+      "風突然變大，荷重再輕也要先收吊臂\n不上頭、不盯盤、不焦慮",
+      "以前看到大跌我會想硬接\n現在照規則，支腳沒打穩就不吊，你不會我教你",
+      "超載的時候逞強，最後是整台翻\n倉位輕一點才站得穩",
+      "原因都還在吵的時候，不吊最安全"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/3 幣圈重挫📉",
+      "比特幣兩年低點🧐",
+      "一天約跌 15%📉"
+     ],
+     "fact": [
+      "12/3 比特幣一度跌破 51,000📉\n24 小時約跌 15%🧐\n2024 年 8 月以來低點📅",
+      "11 月整月跌約四分之一📉\n12/3 再被重砍🧐"
+     ],
+     "take": [
+      "我們的策略是行情亂 倉位就收👊",
+      "不猜底 規則先守好😎",
+      "大跌當天最貴的是衝動🔥",
+      "消息還沒釐清 手上先輕一點🧐"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族看到幣圈 12/3 這種跌法，心臟要夠強",
+      "12/3 比特幣大跌，新手朋友先別慌",
+      "下班滑手機看到比特幣一天約跌 15%，先深呼吸"
+     ],
+     "fact": [
+      "比特幣 12/3 一度跌破 51,000，24 小時約跌 15%，是 2024 年 8 月以來的低點",
+      "媒體報導跌勢和美國國安局的後量子密碼學警告有關，11 月整月比特幣也跌了約四分之一"
+     ],
+     "take": [
+      "以前玩台股有漲跌停可以喘口氣\n幣圈沒有，所以更要先設好止損",
+      "新手最容易在大跌時想一次攤平\n先放輕一點，比較安心",
+      "上班已經夠累了\n行情亂的時候，不盯盤也是一種選擇",
+      "如果今天持倉，你有想好止損放哪裡了嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "比特幣 12/3 這一刀，我當年做加密也被砍過",
+      "空車還是載客，這種行情先看清楚",
+      "冷氣壓縮機超載會跳電，行情也一樣"
+     ],
+     "fact": [
+      "12/3 比特幣一度跌破 51,000，24 小時約跌 15%，2024 年 8 月以來最低",
+      "比特幣 11 月跌約四分之一，12/3 再被砍一輪，是兩年低點"
+     ],
+     "take": [
+      "做過兩年加密，載浮載沉的人都懂\n倉位一重，跳電就是一瞬間",
+      "爬梯子要綁安全繩\n大跌當天，止損就是那條繩子",
+      "我跑車遇到大塞車也不硬繞路\n行情亂就先停一下",
+      "你是打算先看還是先出手？我自己先看"
+     ]
+    }
+   }
+  },
+  {
+   "id": "close-1203",
+   "title": "12/3 美股收盤：那指小漲、道瓊收低，輝達聽證會當天小跌",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/3 美股收盤：那指綠、道瓊紅反過來",
+      "🔥聽證會當天，指數漲跌分家",
+      "📌黃仁勳作證日，美股這樣收"
+     ],
+     "fact": [
+      "12/3（週四）收盤\n那斯達克約漲 0.3%\n標普 500 小漲不到 0.1%\n道瓊約跌 0.2%",
+      "12/3 美股漲跌互見，那斯達克小漲、標普 500 幾乎平盤、道瓊收低約 0.2%",
+      "輝達 12/3 收盤小跌，黃仁勳當天出席參議院聽證會，議員追問晶片是否流入中國"
+     ],
+     "take": [
+      "結論：指數紅綠分家，別看一個數字就下判斷。收工下課",
+      "結論：盤面小動，今晚數據才是重頭戲，分享給有緣人",
+      "結論：聽證會消息多，風控照做",
+      "結論：不追高，也不亂猜，穩住"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/3 收盤，風不大但方向亂",
+      "指數有紅有綠，吊車司機這時候看荷重",
+      "聽證會當天，輝達沒大事也沒好事"
+     ],
+     "fact": [
+      "12/3 美股收盤：那斯達克約漲 0.3%、道瓊約跌 0.2%、標普 500 小漲不到 0.1%",
+      "輝達 12/3 小跌，黃仁勳當天上參議院聽證會"
+     ],
+     "take": [
+      "風向亂的時候，荷重不拉滿\n不上頭、不盯盤、不焦慮",
+      "以前看到小漲就想加碼\n現在照規則，你不會我教你",
+      "指數沒表態，就別硬吊\n等風停再說",
+      "今晚還有非農，支腳先檢查"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/3 收盤漲跌互見📅",
+      "聽證會當天 美股這樣收🧐",
+      "指數紅綠分家😎"
+     ],
+     "fact": [
+      "12/3 那斯達克約漲 0.3%📈\n標普 500 小漲不到 0.1%😎\n道瓊約跌 0.2%📉",
+      "12/3 收盤漲跌互見🧐\n輝達小跌📉\n聽證會是焦點📅"
+     ],
+     "take": [
+      "我們的策略是不被小波動帶著走👊",
+      "今晚數據才是重點 先把倉位看一遍📅",
+      "紅綠分家的時候 規則最重要😎",
+      "行情不明 手上輕一點🧐"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "12/3 美股收盤，上班族早上起床先看這個",
+      "昨晚美股漲跌互見，不用急著反應",
+      "12/3 黃仁勳作證日，美股收這樣"
+     ],
+     "fact": [
+      "12/3 那斯達克約漲 0.3%，標普 500 小漲不到 0.1%，道瓊約跌 0.2%",
+      "輝達 12/3 收盤小跌，當天黃仁勳在參議院聽證會被追問晶片是否流入中國"
+     ],
+     "take": [
+      "昨晚指數紅綠分家\n今天上班前先確認自己的倉位就好",
+      "以前玩台股，看大盤小動不太在意\n轉戰外匯後才知道要看美股臉色",
+      "新手別因為一天的小漲小跌就改計畫\n先看今晚數據",
+      "你昨晚有看盤嗎？不看也沒關係"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "昨晚美股收盤，我早上先看一眼就好",
+      "12/3 美股漲跌互見，空車也是一種選擇",
+      "冷氣工程師看指數，像看電流表"
+     ],
+     "fact": [
+      "12/3 那斯達克約漲 0.3%，道瓊約跌 0.2%，標普 500 小漲不到 0.1%",
+      "輝達 12/3 收盤小跌，當天黃仁勳出席參議院聽證會"
+     ],
+     "take": [
+      "電流表沒爆表，也不代表可以滿載\n倉位還是要留空間",
+      "我跑車遇到小單也不硬接\n指數小動，就別硬出手",
+      "查漏要在沒出事的時候做\n今晚數據前先檢查倉位",
+      "你是打算今晚看非農，還是睡覺？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "close-1202",
+   "title": "12/2 美股收盤：道瓊收高、那指走低，輝達約跌 3%，12/3 晚黃仁勳聽證會",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/2 美股收盤：道瓊紅、那指綠",
+      "🔥週三收盤分歧，輝達拖後腿",
+      "📌輝達 12/3 晚上要上聽證會，前一晚先跌"
+     ],
+     "fact": [
+      "12/2（週三）收盤\n道瓊約漲 0.63%\n那斯達克約跌 0.45%\n標普 500 約跌 0.04%",
+      "12/2 美股漲跌互見，道瓊收高約 0.63%，那斯達克收低約 0.45%，標普 500 幾乎平盤",
+      "輝達 12/2 收盤約跌 3%，黃仁勳 12/3 晚上 11:00（台灣時間）要在參議院聽證會作證"
+     ],
+     "take": [
+      "結論：指數紅綠分家，別只看一個數字就下判斷。收工下課",
+      "結論：聽證會前後消息會很多，風控照做，分享給有緣人",
+      "結論：權值股一動，整個盤都會晃，倉位別重",
+      "結論：看熱鬧可以，上頭不行"
+     ]
+    },
+    "chen": {
+     "open": [
+      "週三的場子，風向左右打轉",
+      "輝達這根支腳，12/2 先晃了一下",
+      "聽證會前一晚，吊臂先收穩"
+     ],
+     "fact": [
+      "12/2 美股收盤，道瓊約漲 0.63%、那斯達克約跌 0.45%、標普 500 約跌 0.04%",
+      "輝達 12/2 收盤約跌 3%，那斯達克明顯偏弱",
+      "黃仁勳 12/3 美東上午 10:00 出席參議院聽證會，台灣時間是晚上 11:00"
+     ],
+     "take": [
+      "一邊漲一邊跌，荷重最難抓\n以前我硬吊，現在照規則",
+      "大消息前一晚最容易手癢\n你不會我教你，先看支腳",
+      "風向不明就別硬吊\n不上頭、不盯盤、不焦慮",
+      "單一支腳在晃，整台車都要檢查\n風大不吊"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/2 收盤分歧 道瓊紅那指綠📉",
+      "輝達收跌約 3% 拖累科技股🧐",
+      "12/3 晚上 11:00 聽證會登場📅"
+     ],
+     "fact": [
+      "道瓊約漲 0.63% 那斯達克約跌 0.45%📈",
+      "標普 500 約跌 0.04% 幾乎平盤😎",
+      "黃仁勳 12/3 美東 10:00 作證 台灣時間晚上 11:00📅"
+     ],
+     "take": [
+      "指數分家 我們的策略先看風險👊",
+      "聽證會前後 消息一定很多🧐",
+      "權值股在動 倉位先管好📉",
+      "不預測 只照規則😎"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "早安，美股 12/2 收盤漲跌互見",
+      "上班族一早看盤，先看到道瓊紅、那指綠",
+      "12/2 輝達收跌，12/3 晚上有聽證會"
+     ],
+     "fact": [
+      "美股 12/2（週三）收盤，道瓊約漲 0.63%、那斯達克約跌 0.45%、標普 500 約跌 0.04%",
+      "12/2 輝達收盤約跌 3%，拖累那斯達克",
+      "黃仁勳預定 12/3 美東上午 10:00 出席參議院聽證會，台灣時間 12/3 晚上 11:00"
+     ],
+     "take": [
+      "新手看到分歧的盤\n先別急著下判斷\n以前玩台股我也常看一半就衝",
+      "上班族不用熬夜盯聽證會\n先把風控設好比較實在",
+      "指數有紅有綠\n代表資金在換位置，不是全面看多",
+      "聽證會當晚，你有想好自己的計畫嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/2 美股收盤，簡單報一下",
+      "週三收盤，道瓊紅、那指綠",
+      "輝達 12/2 跌了，12/3 晚上有聽證會"
+     ],
+     "fact": [
+      "12/2（週三）美股收盤\n道瓊約漲 0.63%\n那斯達克約跌 0.45%\n標普 500 約跌 0.04%",
+      "12/2 輝達收盤約跌 3%，那斯達克因此偏弱",
+      "黃仁勳 12/3 台灣時間晚上 11:00 出席參議院聽證會"
+     ],
+     "take": [
+      "有的車漲、有的車跌\n路況不一致的時候，我寧可空車等一下",
+      "冷氣系統一個零件出問題\n整套都會受影響，權值股也是",
+      "我自己提醒自己：消息多的晚上，先看規則再看盤",
+      "12/3 晚上聽證會，你是照計畫，還是想臨時改？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "close-1201",
+   "title": "12/1 美股收盤：十二月開紅盤，那斯達克領漲約 1.31%",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/1 十二月第一天，美股直接開紅",
+      "🔥週二收盤：AI 類股又回來喘口氣",
+      "📌十二月開張，三大指數一起收高"
+     ],
+     "fact": [
+      "12/1（週二）收盤\n那斯達克約漲 1.31%\n標普 500 約漲 0.8%\n道瓊約漲 0.2%",
+      "美股 12/1 全面收高，那斯達克領漲約 1.31%，標普 500 約漲 0.8%，道瓊小漲約 0.2%",
+      "12/1 輝達等晶片股續反彈，三大指數收紅，那斯達克漲幅最大，約 1.31%"
+     ],
+     "take": [
+      "結論：開紅盤不等於趨勢翻多，風控照做。收工下課",
+      "結論：連兩天的紅，也別把停損拿掉，分享給有緣人",
+      "結論：又是科技股在撐，不是全面開花，別看錯",
+      "結論：十二月才剛開始，倉位照規則來"
+     ]
+    },
+    "chen": {
+     "open": [
+      "十二月第一天，風向又轉了一下",
+      "週二的場子，吊臂穩穩放下",
+      "進了十二月，科技這根支腳又站起來"
+     ],
+     "fact": [
+      "12/1 美股收盤，那斯達克約漲 1.31%、標普 500 約漲 0.8%、道瓊約漲 0.2%",
+      "12/1（週二）晶片股續反彈，那斯達克漲幅最大，約 1.31%",
+      "十二月第一個交易日 12/1，三大指數收高，道瓊漲幅最小，約 0.2%"
+     ],
+     "take": [
+      "連兩天順風，最容易想多吊一點\n以前我就是這樣超載，現在照規則",
+      "好風也別當成天氣\n你不會我教你，先看支腳",
+      "順風的時候最要檢查荷重\n不上頭、不盯盤、不焦慮",
+      "一天的紅改不了計畫\n風大不吊"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/1 十二月開紅盤 那斯達克領漲📈",
+      "週二三大指數收高 晶片股續彈🔥",
+      "十二月第一天 開張見紅😎"
+     ],
+     "fact": [
+      "那斯達克約漲 1.31% 標普 500 約漲 0.8%📈",
+      "道瓊只小漲約 0.2% 漲幅集中在科技股🧐",
+      "12/1 收盤 輝達等晶片股續反彈📅"
+     ],
+     "take": [
+      "連兩天收紅 我們的策略仍然先看風險👊",
+      "開紅盤 不代表整個月翻轉🧐",
+      "消息有漲有跌 風控先行📉",
+      "紅盤當下 先把倉位管好再說😎"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "早安，十二月開張那天美股收得不錯",
+      "上班族一早打開手機，先看到美股 12/1 收紅",
+      "12/1 美股收盤，AI 與晶片股回來了"
+     ],
+     "fact": [
+      "美股 12/1（週二）收盤，那斯達克約漲 1.31%、標普 500 約漲 0.8%、道瓊約漲 0.2%",
+      "12/1 美股收高，晶片股續反彈，那斯達克漲幅最大約 1.31%",
+      "十二月第一個交易日 12/1，三大指數都收紅，但道瓊只小漲約 0.2%"
+     ],
+     "take": [
+      "看到連兩天紅盤先別急著進場\n以前玩台股我也被紅盤沖昏頭\n轉戰外匯才學會先看風險",
+      "新手先確認自己的倉位和停損\n再來看行情",
+      "上班族不用天天盯盤\n設好風控比追漲實用",
+      "連兩天收紅，你的計畫會因此改變嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12 月第一天，美股收紅",
+      "12/1 收盤的結果，簡單報一下",
+      "12/1 美股開紅盤，來看看數字"
+     ],
+     "fact": [
+      "12/1（週二）美股收盤\n那斯達克約漲 1.31%\n標普 500 約漲 0.8%\n道瓊約漲 0.2%",
+      "12/1 三大指數收紅，那斯達克漲最多，約 1.31%，輝達等晶片股續反彈"
+     ],
+     "take": [
+      "漲的那天最容易手癢\n路上客人多，也不代表每個都要載",
+      "紅盤不是加碼的理由\n壓縮機有負載上限，行情也有",
+      "我自己提醒自己：看到紅字綠字，先看規則再看盤",
+      "12/1 收紅的那天，你是照計畫，還是臨時改了？"
+     ]
+    }
+   }
+  }
+ ]
+}

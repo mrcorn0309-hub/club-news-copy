@@ -1,0 +1,1984 @@
+{
+ "date": "2026-12-19",
+ "facts": [
+  {
+   "claim": "美國 11 月非農就業減少 6,000 人，失業率 4.0%（勞工統計局 12/4 公布）",
+   "sources": [
+    "https://www.bls.gov/news.release/archives/empsit_12042026.htm",
+    "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+   ],
+   "official": true
+  },
+  {
+   "claim": "經濟學家預期 11 月非農增加 90,000 人",
+   "sources": [
+    "https://www.housingwire.com/articles/november-payrolls-fall-6000/",
+    "https://www.ibtimes.co.uk/us-employers-cut-jobs-november-labour-market-slowdown-1836798"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/4（週五）收盤大跌：那斯達克約跌 2.4%，標普 500 約跌 1.47%",
+   "sources": [
+    "https://thecircuitry.to/article/sp-500-falls-147-to-729707-as-nasdaq-drops-237-on-ai-selloff-mx9i33ec",
+    "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/4 約跌 8%，AI 與晶片股遭拋售",
+   "sources": [
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-2-4-as-nvidia-slides-7-8-s-p-500",
+    "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/3（週四）收盤漲跌互見：那斯達克約漲 0.3%，標普 500 小漲不到 0.1%，道瓊約跌 0.2%",
+   "sources": [
+    "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/",
+    "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/3 收盤小跌，盤中一度跌幅較大；黃仁勳當天出席參議院聽證會，議員追問晶片是否流入中國",
+   "sources": [
+    "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo",
+    "https://www.kiplinger.com/investing/stocks/dow-snaps-winning-streak-as-salesforce-nvidia-tumble-stock-market-today"
+   ],
+   "official": false
+  },
+  {
+   "claim": "比特幣 12/3 一度跌破 51,000，24 小時跌幅約 15%，是 2024 年 8 月以來的低點",
+   "sources": [
+    "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+    "https://financefeeds.com/bitcoin-plunges-below-51000-as-cryptography-warnings-trigger-2-billion-liquidation-wave/",
+    "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，比特幣重挫與美國國安局（NSA）呼籲加快轉向後量子密碼學的警告有關；該警告沒有點名任何區塊鏈",
+   "sources": [
+    "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk",
+    "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+   ],
+   "official": false
+  },
+  {
+   "claim": "比特幣 11 月整月下跌約四分之一，是 2022 年以來最差的一個月",
+   "sources": [
+    "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears",
+    "https://www.thecoinrepublic.com/2026/12/03/crypto-market-crash-sends-bitcoin-to-51061-after-us-warning/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/1（週二）收盤全面上漲：那斯達克約漲 1.31%、標普 500 約漲 0.8%、道瓊約漲 0.2%，輝達等晶片股續反彈",
+   "sources": [
+    "https://hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417105/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87111%E9%BB%9E-%E7%B4%8D%E6%8C%87%E6%BC%B21-31-nvidia%E6%BC%B22-7",
+    "https://www.fx168news.com/express/fastnews/1478342",
+    "https://news.cnyes.com/news/id/6677098"
+   ],
+   "official": false
+  },
+  {
+   "claim": "聯準會 12/8（週二）至 12/9 召開 FOMC 會議（聯準會官方日程）",
+   "sources": [
+    "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+   ],
+   "official": true
+  },
+  {
+   "claim": "美國 11 月 CPI 在 12/10（週四）美東 8:30 公布，換算台灣時間是 12/10 晚上 9:30（美國勞工統計局公布日程）",
+   "sources": [
+    "https://www.bls.gov/schedule/news_release/cpi.htm"
+   ],
+   "official": true
+  },
+  {
+   "claim": "台股加權指數 12/7（週一）盤中一度重挫約 5%",
+   "sources": [
+    "https://tokenpost.com/news/investing/70072",
+    "https://www.freepressjournal.in/business/taiwan-stock-market-crashes-5-as-nvidia-reviews-chip-shipments-over-us-regulatory-compliance"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達在申報文件中表示，正在重新檢視受管制產品在台灣的出貨是否符合美國規定",
+   "sources": [
+    "https://www.kotakneo.com/news/global-markets/taiwan-index-falls-as-nvidias-chip-shipment-review-adds-to-us-export-control-and-ai-valuation-concerns/",
+    "https://tokenpost.com/news/investing/70072"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台積電 12/7 盤中跌逾 4%",
+   "sources": [
+    "https://mlq.ai/news/taiwans-taiex-falls-4-as-tsmc-drops-in-first-session-since-nvidia-filing",
+    "https://tokenpost.com/news/investing/70072"
+   ],
+   "official": false
+  },
+  {
+   "claim": "比特幣週末一度跌到 41,000 下方，是 2024 年 1 月以來的低點",
+   "sources": [
+    "https://www.tradingview.com/news/tradingview:2c05a13eb094b:0-btcusd-bitcoin-rebounds-7-after-brutal-weekend-crash-sends-prices-below-41-000/",
+    "https://newsbytesapp.com/news/business/bitcoin-dives-to-january-2024-low-amid-ai-encryption-fears/tldr"
+   ],
+   "official": false
+  },
+  {
+   "claim": "比特幣 12/7 反彈回 46,000 上方",
+   "sources": [
+    "https://au.finance.yahoo.com/news/chain-bitcoin-rebounds-above-us-013400960.html",
+    "https://www.newsy-today.com/bitcoin-rebounds-past-46000-as-ai-labs-calm-encryption-panic/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/7（週一）收盤全面收跌：標普 500 約跌 1.02%、那斯達克約跌 1.49%、道瓊約跌 0.67%",
+   "sources": [
+    "https://udn.com/news/story/6811/9926194",
+    "https://news.cnyes.com/news/id/6683755",
+    "https://krmg.com/2026/12/07/how-major-us-stock-indexes-fared-monday-12-7-2026/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/7 收盤約跌 5.72%，費城半導體指數跌近 4%",
+   "sources": [
+    "https://ec.ltn.com.tw/article/breakingnews/5665991",
+    "https://news.cnyes.com/news/id/6683755",
+    "https://qncnews.com/2026/12/07/wall-street-closes-lower-as-tesla-tumbles-10-4-per-cent-and-nvidia-slides/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，輝達延後提交季度報告，並揭露財務報導的內部控制有重大缺失",
+   "sources": [
+    "https://qz.com/nvidia-delays-quarterly-filing-internal-controls-120426",
+    "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/7（週一）收盤下跌約 2,077 點、跌幅約 5.07%，收在 38,886 點",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612070113.aspx",
+    "https://money.udn.com/money/story/5607/9924940"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/8（週二）收盤上漲約 90 點、漲幅約 0.23%，收在 38,976 點",
+   "sources": [
+    "https://udn.com/news/story/7251/9927167",
+    "https://www.nownews.com/news/6899108"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股 12/8 盤中震盪逾 1,000 點，開低後一度下探約 38,244 點，之後翻紅",
+   "sources": [
+    "https://www.nownews.com/news/6899108",
+    "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E9%96%83%E7%8F%BE3%E8%90%AC9%E5%8D%83%E9%BB%9E-%E7%B5%82%E5%A0%B4%E7%BF%BB%E7%B4%85%E6%94%B638976%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E8%B7%8C0-47-%E8%81%AF%E7%99%BC%E7%A7%91-055500432.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台積電 12/8 收盤跌 10 元",
+   "sources": [
+    "https://www.nownews.com/news/6899108",
+    "https://finance.ettoday.net/news/3285326"
+   ],
+   "official": false
+  },
+  {
+   "claim": "外資 12/8 連續第 3 個交易日賣超，三大法人合計賣超約 282 億元",
+   "sources": [
+    "https://www.storm.mg/article/11188866",
+    "https://www.chinatimes.com/realtimenews/20261208003192-260410"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/8（週二）收盤止跌反彈：標普 500 約漲 0.48%、那斯達克約漲 0.84%、道瓊約漲 0.63%",
+   "sources": [
+    "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026",
+    "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "微軟 12/8 收盤約漲 4%，軟體股領漲；晶片股收盤仍偏弱",
+   "sources": [
+    "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026",
+    "https://investinglive.com/stocks/us-stocks-rise-as-software-leads-tech-rebound-ahead-of-fed-decision/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/9（週三）收盤下跌約 343 點、跌幅約 0.88%，收在 38,633 點；成交值約 5,395 億元",
+   "sources": [
+    "https://newtalk.tw/news/view/2026-12-09/1076156",
+    "https://news.tvbs.com.tw/money/4063062"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股 12/9 盤中最低下探約 38,323 點，一度跌逾 650 點，尾盤跌幅收斂",
+   "sources": [
+    "https://newtalk.tw/news/view/2026-12-09/1076156",
+    "https://www.storm.mg/article/11189346"
+   ],
+   "official": false
+  },
+  {
+   "claim": "外資 12/9 賣超約 357 億元，連續第 4 個交易日賣超；三大法人合計賣超約 355 億元",
+   "sources": [
+    "https://newtalk.tw/news/view/2026-12-09/1076156",
+    "https://news.tvbs.com.tw/money/4063062"
+   ],
+   "official": false
+  },
+  {
+   "claim": "聯準會 12/9（週三）宣布升息一碼（25 個基點），並釋出 2027 年可能再升息的訊號",
+   "sources": [
+    "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html",
+    "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026",
+    "https://thelibraryestate.com/united-states-markets-mid-afternoon-update-stocks-slide-after-the-fed-hikes-and-signals-more-to-come-dec-9-2026/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/9（週三）聯準會決議日收盤幾乎持平：道瓊約跌 0.01%、標普 500 約漲 0.01%、那斯達克約漲 0.16%",
+   "sources": [
+    "https://www.fx168news.com/express/fastnews/1483174",
+    "https://k.sina.cn/article_1699432410_654b47da02001yhkc.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/10（週四）開盤上漲 475.3 點，以 39,108.59 點開出",
+   "sources": [
+    "https://money.udn.com/money/story/5607/9931188",
+    "https://www.cna.com.tw/news/afe/202612100031.aspx"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月 CPI 在 12/10（週四）公布，年增 3.7%、月減 0.1%，兩者都符合市場預期",
+   "sources": [
+    "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B11%E6%9C%88cpi%E5%B9%B4%E5%A2%9E3-7-%E6%9C%88%E6%B8%9B0-1-%E5%9D%87%E7%AC%A6%E5%90%88%E5%B8%82%E5%A0%B4%E9%A0%90%E6%9C%9F-141704309.html",
+    "https://news.cnyes.com/news/id/6689193",
+    "https://finance.ettoday.net/news/3286855"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月核心 CPI 年增 2.9%",
+   "sources": [
+    "https://tw.stock.yahoo.com/news/cpi%E6%9C%88%E6%B8%9B%E4%BB%8D%E9%9B%A3%E5%AE%89%E5%BF%83-%E7%BE%8E%E5%9C%8B11%E6%9C%88%E6%A0%B8%E5%BF%83%E9%80%9A%E8%86%A8%E5%B9%B4%E5%A2%9E2-9-fed%E5%8D%87%E6%81%AF%E9%A0%90%E6%9C%9F%E4%B8%8D%E9%80%80-133418584.html",
+    "https://news.vocofm.com/%E8%B2%A1%E7%B6%93%E6%96%B0%E8%81%9E/218177/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，11 月 CPI 月減主要反映汽油價格下跌",
+   "sources": [
+    "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target",
+    "https://stocktwits.com/news-articles/markets/equity/us-cpi-falls-in-november-as-gas-prices-tumble-bullard-says-decision-on-january-fed-rate-hike-a-close-call/cN5N3byR9xA"
+   ],
+   "official": false
+  },
+  {
+   "claim": "CPI 公布後美股盤中走勢分歧，各家報導的盤中指數漲跌幅不一，收盤結果尚待確認",
+   "sources": [
+    "https://seekingalpha.com/news/4681217-sp500-nasdaq-composite-dow-jones-wall-street?feed_item_type=news",
+    "https://tw.news.yahoo.com/%E7%BE%8E11%E6%9C%88cpi%E5%B9%B4%E5%A2%9E%E7%AC%A6%E9%A0%90%E6%9C%9F-%E7%BE%8E%E8%82%A1%E6%97%A9%E7%9B%A4%E6%BC%B2%E8%B7%8C%E4%BA%92%E8%A6%8B-145443736.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/10（週四）收盤上漲 246.83 點、漲幅約 0.64%，收在 38,880.12 點；成交金額約 5,825 億元",
+   "sources": [
+    "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2246-83%E9%BB%9E-054953129.html",
+    "https://vocus.cc/article/6b1a7561fd897800019bacdd"
+   ],
+   "official": false
+  },
+  {
+   "claim": "外資 12/10 賣超約 82.98 億元，連續第 5 個交易日賣超；三大法人合計賣超約 74.92 億元",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612100174.aspx",
+    "https://vocus.cc/article/6b1a9b54fd89780001a3a585"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/10（週四）收盤全面大跌：道瓊約跌 3.13%（約 1,587 點）、那斯達克約跌 3.03%、標普 500 約跌 2.91%",
+   "sources": [
+    "https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey",
+    "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，英國雲端業者 Nscale 暫停替 Anthropic 興建的西維吉尼亞資料中心，理由是資金需求，AI 基礎建設的資金疑慮升溫",
+   "sources": [
+    "https://qz.com/nscale-pauses-anthropic-data-center-nasdaq-futures-121026",
+    "https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/10 的賣壓加上 11 月 CPI 年增 3.7%、聯準會前一天（12/9）剛升息，市場同時面對 AI 與通膨兩個壓力",
+   "sources": [
+    "https://finance.yahoo.com/markets/stocks/articles/dow-plunges-ai-sell-off-211538706.html",
+    "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/11（週五）收盤重挫 2,065.73 點、跌幅約 5.31%，收在 36,814.39 點，為台股史上第 6 大單日收盤跌點",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612110118.aspx",
+    "https://money.udn.com/money/story/5607/9934329",
+    "https://www.ftnn.com.tw/news/604382"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台積電 12/11 收盤下跌 100 元，收在 2,010 元，跌幅約 4.74%",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612110118.aspx",
+    "https://money.udn.com/money/story/5607/9934329"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/11 台股重挫主要連動前一晚（12/10）美股科技股大跌，AI 投資與融資疑慮升溫，台達電、聯發科等電子權值股也大幅下挫",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612110118.aspx",
+    "https://www.ftnn.com.tw/news/604382"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/11（週五）收盤漲跌互見：那斯達克約漲 1.09% 收在 23,587.96，標普 500 約漲 0.28% 收在 7,066.17，道瓊約跌 0.31% 收在 48,993.88",
+   "sources": [
+    "https://thecircuitry.to/article/sp-500-gains-028-to-706617-as-chips-rebound-and-oil-drops-mxji683k",
+    "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-11-2026/",
+    "https://cn.investing.com/news/stock-market-news/article-3711490"
+   ],
+   "official": false
+  },
+  {
+   "claim": "費城半導體指數 12/11 反彈約 4.2%",
+   "sources": [
+    "https://uanalyze.com.tw/articles/2141863356",
+    "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+   ],
+   "official": false
+  },
+  {
+   "claim": "國際油價 12/11 大跌約 6%，能源類股是當天最弱的類股",
+   "sources": [
+    "https://news.cnyes.com/news/id/6691066",
+    "https://thecompanychronicle.com/story/stocks-close-chips-rebound-oil-slides-dow-falls-december-11-2026"
+   ],
+   "official": false
+  },
+  {
+   "claim": "道瓊、標普 500 本週（12/7 至 12/11）各跌逾 3%，那斯達克本週也收跌",
+   "sources": [
+    "https://news.cnyes.com/news/id/6690796",
+    "https://mlq.ai/news/nasdaq-gains-11-as-chips-rebound-but-dow-and-sp-500-lose-3-on-week/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月零售銷售（Census 初值）預定 12/16（週三）美東 8:30 公布，換算台灣時間 12/16 晚上 9:30",
+   "sources": [
+    "https://www.census.gov/retail/release_schedule.html"
+   ],
+   "official": true
+  },
+  {
+   "claim": "美國 11 月 PPI 預定 12/15（週二）美東 8:30 公布",
+   "sources": [
+    "https://fedratecalc.com/ppi-release-date/",
+    "https://www.marketsunpacked.com/2026/12/ppi-december-2026-release-date.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "歐洲央行（ECB）與英國央行（BoE）利率決議都在 12/17（週四）公布；日本央行（BoJ）決議在 12/18（週五）東京時間公布",
+   "sources": [
+    "https://fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643",
+    "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/",
+    "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/14（週一）收盤上漲 213.78 點、漲幅約 0.58%，收在 37,028.17 點；成交金額約 6,153.7 億元",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612140145.aspx",
+    "https://finance.ettoday.net/news/3288473"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股 12/14 早盤一度大漲近千點，盤中最高 37,811.58 點，之後漲幅收斂，收盤只剩約 0.58%",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612140145.aspx",
+    "https://www.pocket.tw/school/articles/article-mxmx8afj/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台積電 12/14 收盤上漲 40 元，收在 2,050 元",
+   "sources": [
+    "https://finance.ettoday.net/news/3288473",
+    "https://www.ftnn.com.tw/news/605009"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月 PPI 預定 12/15（週二）美東 8:30 公布，換算台灣時間是 12/15 晚上 9:30",
+   "sources": [
+    "https://fedratecalc.com/ppi-release-date/",
+    "https://thriveinmarkets.com/ja/calendar/indicator/ppi/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "本週（12/14 至 12/18）重點日程：12/15 PPI、12/16 零售銷售、12/17 ECB 與 BoE 決議、12/18 BoJ 決議",
+   "sources": [
+    "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions",
+    "https://mlq.ai/news/week-ahead-oracle-micron-us-retail-sales-and-three-rate-decisions/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/14（週一）收盤全面收黑：道瓊跌 494.33 點、約 1.01%，收在 48,499.55；標普 500 跌 81.59 點、約 1.15%，收在 6,984.58；那斯達克跌 279.21 點、約 1.18%，收在 23,308.75",
+   "sources": [
+    "https://news.cnyes.com/news/id/6692871",
+    "https://uanalyze.com.tw/articles/5450663539",
+    "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/14 早盤一度上漲，標普 500 盤中漲近 1%，之後翻黑收跌",
+   "sources": [
+    "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026",
+    "https://www.thenewpulsefm.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "費城半導體指數 12/14 下跌約 3.07%，摩根大通收盤跌近 3%",
+   "sources": [
+    "https://news.cnyes.com/news/id/6692871",
+    "https://uanalyze.com.tw/articles/5450663539"
+   ],
+   "official": false
+  },
+  {
+   "claim": "標普 500 12/14 收在 6,984.58，跌破 7,000 點整數關卡",
+   "sources": [
+    "https://uanalyze.com.tw/articles/5450663539",
+    "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月 PPI 在 12/15（週二）公布，年增 5.7%（市場預期約 5.9%），月減 0.1%",
+   "sources": [
+    "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335",
+    "https://www.tokenpost.com/news/investing/75571"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/15（週二）收盤走弱：道瓊跌約 786 點、約 1.6%，收在 47,713.51",
+   "sources": [
+    "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-15-2026",
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/15（週二）收盤，標普 500 跌約 1.30%，收在 6,893.46",
+   "sources": [
+    "https://vistapglobal.com/stock-market-today-december-15-2026-bearish-sp-500-falls-1-30-dow-sheds-786-points-as-hot-core-ppi-views-fuel-fed-hike-fears-ant-azn-eprx-kod-modd-net-orcl-ser-spcx-tsla/",
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/15（週二）收盤，那斯達克跌約 0.87%，收在 23,106.43",
+   "sources": [
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/nasdaq-composite-closes-0-87-prozent-lower-at-23-106-43-amid-ai-worries/70676067",
+    "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-15-2026"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/15 美股賣壓與 PPI 公布後市場擔心聯準會 2027 年可能再升息有關，輝達也走弱，拖累道瓊",
+   "sources": [
+    "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/15 收盤後道瓊與那斯達克今年以來的漲幅都已歸零，轉為負值",
+   "sources": [
+    "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/",
+    "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/15（週二）收盤下跌 926.11 點、跌幅 2.50%，收在 36,102.06 點",
+   "sources": [
+    "https://focustaiwan.tw/business/202612150013",
+    "https://edgeconsultancykw.com/asia-market-wrap-15-december-2026/",
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-2-50-prozent-lower-at-36-102-06-on-ai-fears/70674541"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股 12/15 盤中一度跌破 36,000 點，最低約 35,980.87 點",
+   "sources": [
+    "https://www.ad-hoc-news.de/boerse/news/marktberichte/taiwan-weighted-closes-2-50-prozent-lower-at-36-102-06-on-ai-fears/70674541",
+    "https://vocus.cc/article/6b21635afd89780001515fd4"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/15 台股重挫連動前一晚（12/14）美股科技股大跌，市場對 AI 前景的疑慮延續，台積電是主要拖累",
+   "sources": [
+    "https://focustaiwan.tw/business/202612150013",
+    "https://www.fxbrokertrust.com/insights/taiwan-stocks-plunge-nearly-1000-points-as-us-selloff-hits-semis"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月零售銷售在 12/16（週三）公布，月增持平；剔除汽油站後月增 0.5%，汽油站銷售月減 5.3%",
+   "sources": [
+    "https://stockanalysis.com/news/us-retail-sales-november-2026/",
+    "https://www.dailyherald.com/2026/12/16/retail-sales-november/",
+    "https://www.kiro7.com/news/business/retail-sales-flatten/YF3RWUPJ643T7MMYTFMC4PANXM/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/16（週三）收盤全面收紅：道瓊漲 202.91 點、約 0.43%，收在 47,916.42；標普 500 漲 80.62 點、約 1.17%，收在 6,974.08；那斯達克漲 342.07 點、約 1.48%，收在 23,448.50",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612170013.aspx",
+    "https://ec.ltn.com.tw/article/breakingnews/5675164"
+   ],
+   "official": false
+  },
+  {
+   "claim": "道瓊 12/16 結束連續 5 個交易日的跌勢",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612170013.aspx",
+    "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%A4%A7%E6%BC%B2%E8%BF%918-%E9%A0%98%E6%BC%B2%E6%99%B6%E7%89%87%E8%82%A1-%E9%81%93%E7%93%8A%E7%B5%82%E7%B5%905%E9%80%A3%E8%B7%8C-212433987.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/16 美股反彈由晶片股領軍，標普 500 資訊科技類股漲幅居各類股之首",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612170013.aspx",
+    "https://ec.ltn.com.tw/article/breakingnews/5675164"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/16 最新經濟數據使市場仍預期聯準會下月可能再升息",
+   "sources": [
+    "https://www.cna.com.tw/news/afe/202612170013.aspx",
+    "https://tw.news.yahoo.com/%E7%BE%8E%E5%85%89%E5%A4%A7%E6%BC%B2%E8%BF%918-%E9%A0%98%E6%BC%B2%E6%99%B6%E7%89%87%E8%82%A1-%E9%81%93%E7%93%8A%E7%B5%82%E7%B5%905%E9%80%A3%E8%B7%8C-212433987.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/17（週四）收盤大漲 1,400.71 點、漲幅約 3.80%，收在 38,267.23 點",
+   "sources": [
+    "https://finance.ettoday.net/news/3290396",
+    "https://news.cts.com.tw/cna/money/202612/202612173112930.html",
+    "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B21400-71%E9%BB%9E-055536522.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股 12/17 開盤約 37,487.85 點，盤中最高約 38,411.45 點",
+   "sources": [
+    "https://www.twse.com.tw/zh/indices/taiex/mi-5min-hist.html",
+    "https://news.pchome.com.tw/finance/nownews/20261217/index-79748599144607207003.html"
+   ],
+   "official": false
+  },
+  {
+   "claim": "外資 12/17 賣超約 96 億元",
+   "sources": [
+    "https://news.cnyes.com/news/id/6696646",
+    "https://www.chinatimes.com/realtimenews/20261217003655-260410"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，12/17 台股大漲連動前一晚（12/16）美股晶片股反彈，台積電領軍",
+   "sources": [
+    "https://udn.com/news/story/7251/9945219",
+    "https://www.businesstoday.com.tw/article/category/183008/post/202612170017/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "路透調查：70 位經濟學家全數預期日本央行 12 月升息一碼（25 個基點）至 1.5%",
+   "sources": [
+    "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334",
+    "https://investinglive.com/central-banks/all-70-economists-expect-a-boj-hike-this-month-but-dovish-board-picks-could-slow-2027"
+   ],
+   "official": false
+  },
+  {
+   "claim": "日本央行 12/17 至 12/18 開會，決議在 12/18（週五）東京時間公布",
+   "sources": [
+    "https://www.businesstoday.com.my/2026/12/01/boj-likely-to-increase-rates-later-this-month/",
+    "https://www.fxstreet.com/news/boj-to-raise-rates-by-a-quarter-point-in-december-reuters-poll-202612092334"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/17（週四）收盤全面大漲：那斯達克約漲 4.14%、收在 24,420.18；道瓊約漲 2.21%（1,057.37 點）、收在 48,973.79；標普 500 約漲 3.19%、收在 7,196.60",
+   "sources": [
+    "https://uanalyze.com.tw/articles/6507464134",
+    "https://ec.ltn.com.tw/article/breakingnews/5676387",
+    "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "輝達 12/17 收盤約漲 12%；費城半導體指數大漲逾 8%，站上 10,000 點",
+   "sources": [
+    "https://ec.ltn.com.tw/article/breakingnews/5676387",
+    "https://www.chinatimes.com/realtimenews/20261218000984-260410"
+   ],
+   "official": false
+  },
+  {
+   "claim": "媒體報導，市場原本擔心美國商務部長盧特尼克在參議院聽證會釋出更嚴格的晶片管制，證詞沒有讓情況惡化，12/17 買盤湧入，美光同日也大漲",
+   "sources": [
+    "https://www.nownews.com/news/6901757",
+    "https://uanalyze.com.tw/articles/6507464134"
+   ],
+   "official": false
+  },
+  {
+   "claim": "歐洲央行（ECB）12/17（週四）宣布升息 25 個基點，存款機制利率升至 2.75%，12/23 生效",
+   "sources": [
+    "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+   ],
+   "official": true
+  },
+  {
+   "claim": "英國央行（BoE）12/17（週四）維持利率 4% 不變，出乎市場預期",
+   "sources": [
+    "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+    "https://world-today-journal.com/ecb-set-to-hike-after-boe-holds-rates-at-4/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股加權指數 12/18（週五）收盤上漲 170.15 點、漲幅約 0.44%，收在 38,437 點；成交金額約 1.02 兆元",
+   "sources": [
+    "https://money.udn.com/money/story/5607/9948505",
+    "https://finance.ettoday.net/news/3291047"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台股 12/18 盤中一度衝到約 39,409 點，收盤漲幅回吐約 85%",
+   "sources": [
+    "https://vocus.cc/article/6b24e6d3fd8978000140f2b9",
+    "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "台積電 12/18 收盤 2,125 元、上漲約 1.67%，是撐住大盤的主要力量",
+   "sources": [
+    "https://finance.ettoday.net/news/3291047",
+    "https://www.pocket.tw/school/articles/article-mxsnqvlx/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "外資 12/18 買超台股逾 200 億元（各媒體約 205 億至 207 億，統計口徑略有差異）",
+   "sources": [
+    "https://news.pchome.com.tw/finance/cna/20261218/index-17975898141073918003.html",
+    "https://uanalyze.com.tw/articles/7300164238"
+   ],
+   "official": false
+  },
+  {
+   "claim": "記憶體與 PCB 材料股 12/18 重挫，櫃買指數收跌",
+   "sources": [
+    "https://www.pocket.tw/school/articles/article-mxsnqvlx/",
+    "https://vocus.cc/article/6b24e6d3fd8978000140f2b9"
+   ],
+   "official": false
+  },
+  {
+   "claim": "日本央行 12/18（週五）以 7 比 2 表決升息一碼至 1.5%，為 31 年來新高，12/21 生效；今年第 3 次升息",
+   "sources": [
+    "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/",
+    "https://www.nippon.com/en/articles/-/59208"
+   ],
+   "official": false
+  },
+  {
+   "claim": "日本央行總裁植田和男 12/18 記者會表示未來仍會升息，但時點與步調沒有預設",
+   "sources": [
+    "https://finance.yahoo.com/economy/policy/articles/bank-japan-governor-uedas-comments-065804744.html",
+    "https://startupfortune.com/bank-of-japan-lifts-rates-to-15-a-31-year-high-over-two-dissents/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美光 12/17 公布財報，營收與調整後每股盈餘優於預期，但盤後與 12/18 盤前股價下跌，市場擔心記憶體景氣循環",
+   "sources": [
+    "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+    "https://www.tradingkey.com/analysis/stocks/us-stocks/262353664-micron-slides-post-earnings-investors-weigh-memory-cycle-risks-tradingkey"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美國 11 月個人所得與支出（含 PCE 物價指數）與 Q3 GDP 第三次估計，預定 12/23（週三）美東 8:30 公布，換算台灣時間 12/23 晚上 9:30",
+   "sources": [
+    "https://www.bea.gov/news/schedule",
+    "https://www.financecalendar.com/event/us-personal-income-and-outlays-pce-december-2026/"
+   ],
+   "official": true
+  },
+  {
+   "claim": "美股 12/24（週四）聖誕夜提早收盤，股市美東 1:00 pm 收盤",
+   "sources": [
+    "https://www.finder.com/stock-trading/nyse-holidays",
+    "https://stockmarkethours.org/nyse-holidays-2026"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/25（週五）聖誕節休市整天",
+   "sources": [
+    "https://www.finder.com/stock-trading/nyse-holidays",
+    "https://stockmarkethours.org/nyse-holidays-2026"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美股 12/18（週五）收盤連漲第 3 天：標普 500 約漲 1.46% 收在 7,301.33；那斯達克約漲 1.92% 收在 24,888.18；道瓊約漲 1.23%（600.84 點）收在 49,574.63",
+   "sources": [
+    "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "https://usnewsamerica.com/dow-rises-600-84-points-as-stocks-close-higher-for-a-third-straight-day-on-friday/",
+    "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "美光 12/18 股價下跌，拖累晶片股，但美股大盤整體收高",
+   "sources": [
+    "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026",
+    "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+   ],
+   "official": false
+  },
+  {
+   "claim": "12/19（週六）美股休市，下一個交易日是 12/21（週一）",
+   "sources": [
+    "https://www.finder.com/stock-trading/nyse-holidays",
+    "https://stockmarkethours.org/nyse-holidays-2026"
+   ],
+   "official": false
+  }
+ ],
+ "sources": [
+  {
+   "title": "快訊／台股收漲170點、成交量破兆 台積電漲35元至2125（ETtoday）",
+   "url": "https://finance.ettoday.net/news/3291047"
+  },
+  {
+   "title": "台股漲170.15點（經濟日報）",
+   "url": "https://money.udn.com/money/story/5607/9948505"
+  },
+  {
+   "title": "外資買超台股逾207億（中央社）",
+   "url": "https://news.pchome.com.tw/finance/cna/20261218/index-17975898141073918003.html"
+  },
+  {
+   "title": "Bank of Japan takes rates to a 31-year high（Japan Times）",
+   "url": "https://www.japantimes.co.jp/business/2026/12/18/economy/boj-raises-rates/"
+  },
+  {
+   "title": "BOJ Decides to Raise Rates to 1.5 Pct（Nippon.com）",
+   "url": "https://www.nippon.com/en/articles/-/59208"
+  },
+  {
+   "title": "Micron revenue grows 366%, shares fall after hours（StockAnalysis）",
+   "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+  },
+  {
+   "title": "美股收盤／輝達大漲約 12% 那斯達克勁揚 4.16%（UAnalyze）",
+   "url": "https://uanalyze.com.tw/articles/6507464134"
+  },
+  {
+   "title": "美股收盤》輝達強彈近12％！道瓊飆千點（自由財經）",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5676387"
+  },
+  {
+   "title": "Nasdaq jumps 4.1% as Nvidia leads Wall Street rally（Invezz）",
+   "url": "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+  },
+  {
+   "title": "ECB Monetary policy decisions 17 Dec 2026（ECB）",
+   "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+  },
+  {
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold（CNBC）",
+   "url": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html"
+  },
+  {
+   "title": "US retail sales unchanged in November（StockAnalysis）",
+   "url": "https://stockanalysis.com/news/us-retail-sales-november-2026/"
+  },
+  {
+   "title": "Retail sales flatten in November from October as shoppers spent less on gas（Daily Herald）",
+   "url": "https://www.dailyherald.com/2026/12/16/retail-sales-november/"
+  },
+  {
+   "title": "Taiwan shares plunge over 900 points amid lingering AI concerns（Focus Taiwan）",
+   "url": "https://focustaiwan.tw/business/202612150013"
+  },
+  {
+   "title": "How major US stock indexes fared Tuesday 12/15/2026（WTOP）",
+   "url": "https://wtop.com/national/2026/12/how-major-us-stock-indexes-fared-tuesday-12-15-2026"
+  },
+  {
+   "title": "Why the Stock Market Fell Today: Dow Drops 786 Points（Around Prague）",
+   "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-dow-drops-786-points-s-p-500-slips-1-30-as"
+  },
+  {
+   "title": "Nasdaq Composite Closes 0.87% Lower at 23,106.43（Ad-hoc-news）",
+   "url": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nasdaq-composite-closes-0-87-prozent-lower-at-23-106-43-amid-ai-worries/70676067"
+  },
+  {
+   "title": "investingLive Americas FX news wrap 15 Dec（investingLive）",
+   "url": "https://investinglive.com/news/investinglive-americas-fx-news-wrap-15-dec-dow-and-nasdaq-erase-their-2026-gains/"
+  },
+  {
+   "title": "〈美股盤後〉晶片股反彈仍難翻身！道瓊、標普週跌逾3%（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6690796"
+  },
+  {
+   "title": "S&P 500 gains 0.28% to 7,066.17 as chips rebound and oil drops（The Circuitry）",
+   "url": "https://thecircuitry.to/article/sp-500-gains-028-to-706617-as-chips-rebound-and-oil-drops-mxji683k"
+  },
+  {
+   "title": "台股重摔2065.73點寫史上第6大跌點 台積電跌100元（中央社）",
+   "url": "https://www.cna.com.tw/news/afe/202612110118.aspx"
+  },
+  {
+   "title": "台積電陷入2千元保衛戰 大盤收低2,065點、寫史上第六大跌點（經濟日報）",
+   "url": "https://money.udn.com/money/story/5607/9934329"
+  },
+  {
+   "title": "台股暴跌2065點寫史上第6大跌點（FTNN）",
+   "url": "https://www.ftnn.com.tw/news/604382"
+  },
+  {
+   "title": "Dow Plunges 1,500 Points, Nvidia Drops Over 5%（TradingKey）",
+   "url": "https://www.tradingkey.com/analysis/stocks/us-stocks/262344655-us-stock-dow-plunges-1500-points-nvidia-cpi-fed-rate-hike-tradingkey"
+  },
+  {
+   "title": "Dow drops 1,500 points for worst day since early November（CNBC）",
+   "url": "https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html"
+  },
+  {
+   "title": "Nasdaq 100 futures fall as Nscale pauses Anthropic data center（Quartz）",
+   "url": "https://qz.com/nscale-pauses-anthropic-data-center-nasdaq-futures-121026"
+  },
+  {
+   "title": "台股收跌343點！外資連4砍（新頭殼）",
+   "url": "https://newtalk.tw/news/view/2026-12-09/1076156"
+  },
+  {
+   "title": "外資連4砍提款357億！台股重挫343點（TVBS）",
+   "url": "https://news.tvbs.com.tw/money/4063062"
+  },
+  {
+   "title": "聯發科率多頭力推大盤漲90.53點、收38,976點（經濟日報／udn）",
+   "url": "https://udn.com/news/story/7251/9927167"
+  },
+  {
+   "title": "台股收盤翻紅！盤中震盪逾千點（NOWnews）",
+   "url": "https://www.nownews.com/news/6899108"
+  },
+  {
+   "title": "快訊／台股收漲90點 台積電跌10元（ETtoday）",
+   "url": "https://finance.ettoday.net/news/3285326"
+  },
+  {
+   "title": "三大法人賣超281.83億（風傳媒）",
+   "url": "https://www.storm.mg/article/11188866"
+  },
+  {
+   "title": "Employment Situation 2026 M11（BLS）",
+   "url": "https://www.bls.gov/news.release/archives/empsit_12042026.htm"
+  },
+  {
+   "title": "S&P 500 falls 1.47% to 7,297.07 as Nasdaq drops 2.37%（The Circuitry）",
+   "url": "https://thecircuitry.to/article/sp-500-falls-147-to-729707-as-nasdaq-drops-237-on-ai-selloff-mx9i33ec"
+  },
+  {
+   "title": "Nasdaq falls 2.4% as Nvidia plunges 8%（Invezz）",
+   "url": "https://invezz.com/news/2026/12/04/nasdaq-falls-2-4-as-nvidia-plunges-8-on-delayed-filing-report/"
+  },
+  {
+   "title": "Nasdaq drops 2.4% as Nvidia slides 7.8%（Around Prague）",
+   "url": "https://aroundprague.cz/en/news/us/why-the-stock-market-fell-today-nasdaq-drops-2-4-as-nvidia-slides-7-8-s-p-500"
+  },
+  {
+   "title": "U.S. job market cools in November（HousingWire）",
+   "url": "https://www.housingwire.com/articles/november-payrolls-fall-6000/"
+  },
+  {
+   "title": "Stock Market Today, Dec. 3（Motley Fool）",
+   "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-cybersecurity-stocks-soar-as-nvidia-faces-congress-and-the-dow-slips/"
+  },
+  {
+   "title": "Nasdaq leads mixed US stock close as Nvidia slips（InvestingLive）",
+   "url": "https://investinglive.com/stocks/nasdaq-leads-mixed-us-stock-close-as-nvidia-slips/"
+  },
+  {
+   "title": "Wall Street ends mixed after US senators grill Nvidia CEO（Free Malaysia Today）",
+   "url": "https://www.freemalaysiatoday.com/category/business/2026/12/04/wall-street-ends-mixed-after-us-senators-grill-nvidia-ceo"
+  },
+  {
+   "title": "Bitcoin plunges 15%（The Block）",
+   "url": "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627"
+  },
+  {
+   "title": "Bitcoin Drops 15% Below $51K（FinanceFeeds）",
+   "url": "https://financefeeds.com/bitcoin-plunges-below-51000-as-cryptography-warnings-trigger-2-billion-liquidation-wave/"
+  },
+  {
+   "title": "Bitcoin Crashes to Two-Year Low（Decrypt）",
+   "url": "https://decrypt.co/384492/bitcoin-price-crashes-two-year-low-ai-quantum-fears"
+  },
+  {
+   "title": "Bitcoin slid on a cryptography warning（CoinDesk）",
+   "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+  },
+  {
+   "title": "US stocks close mixed as Dow rises and Nasdaq slips（InvestingLive）",
+   "url": "https://investinglive.com/stocks/us-stocks-close-mixed-as-dow-rises-and-nasdaq-slips/"
+  },
+  {
+   "title": "U.S. stocks mixed at close of trade（Investing.com）",
+   "url": "https://www.investing.com/news/stock-markets-news/us-stocks-mixed-at-close-of-trade-dow-jones-industrial-average-up-063-5062652"
+  },
+  {
+   "title": "Dow Adds 322, Nasdaq Drops 111, S&P 500 Slips 3（TV News Check）",
+   "url": "https://tvnewscheck.com/business/article/dow-adds-322-nasdaq-drops-111-sp-500-slips-3/"
+  },
+  {
+   "title": "Senate Banking panel sets Huang testimony for Dec. 3（The Hill）",
+   "url": "https://thehill.com/homenews/senate/6238064-nvidia-ceo-ai-hearing-december/"
+  },
+  {
+   "title": "美股｜道指收市升111點 納指漲1.31%（香港01）",
+   "url": "https://hk01.com/%E8%B2%A1%E7%B6%93%E5%BF%AB%E8%A8%8A/60417105/%E7%BE%8E%E8%82%A1-%E9%81%93%E6%8C%87%E6%94%B6%E5%B8%82%E5%8D%87111%E9%BB%9E-%E7%B4%8D%E6%8C%87%E6%BC%B21-31-nvidia%E6%BC%B22-7"
+  },
+  {
+   "title": "道指、標普500、納指12月1日收盤（FX168）",
+   "url": "https://www.fx168news.com/express/fastnews/1478342"
+  },
+  {
+   "title": "〈美股盤後〉AI交易熱再起 標普、那指12月開紅盤（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6677098"
+  },
+  {
+   "title": "Wall Street Closes Higher as Nasdaq Leads Monday Market Gains（NBC Palm Springs）",
+   "url": "https://www.nbcpalmsprings.com/business-finance-and-tech/2026/11/30/wall-street-closes-higher-as-nasdaq-leads-monday-market-gains"
+  },
+  {
+   "title": "Nasdaq gains over 1% at close on 30th November（Dimsum Daily）",
+   "url": "https://www.dimsumdaily.hk/nasdaq-gains-over-1-at-close-on-30th-november-but-ends-month-in-negative-territory/"
+  },
+  {
+   "title": "BLS 2026 年 12 月發布日程：Employment Situation for November 2026（美國勞工統計局）",
+   "url": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  },
+  {
+   "title": "Meeting calendars：2026 FOMC Meetings（聯準會）",
+   "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm"
+  },
+  {
+   "title": "BLS CPI 公布日程（美國勞工統計局）",
+   "url": "https://www.bls.gov/schedule/news_release/cpi.htm"
+  },
+  {
+   "title": "Taiwan Stocks Fall 5% Early After Nvidia Discloses Shipment Review（TokenPost）",
+   "url": "https://tokenpost.com/news/investing/70072"
+  },
+  {
+   "title": "Bitcoin rebounds above US$46,000（Yahoo Finance）",
+   "url": "https://au.finance.yahoo.com/news/chain-bitcoin-rebounds-above-us-013400960.html"
+  },
+  {
+   "title": "美股收盤／四大指數收黑 費半挫跌4%（經濟日報）",
+   "url": "https://udn.com/news/story/6811/9926194"
+  },
+  {
+   "title": "〈美股盤後〉特斯拉崩10% 輝達再挫近6%（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6683755"
+  },
+  {
+   "title": "台股跌2077.18點（中央社）",
+   "url": "https://www.cna.com.tw/news/afe/202612070113.aspx"
+  },
+  {
+   "title": "Stocks close: Microsoft jumps 4%, S&P 500 gains 0.5%（The Company Chronicle）",
+   "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-0-5-percent-microsoft-4-percent-chips-fall-december-8-2026"
+  },
+  {
+   "title": "Stock market today: Dow, S&P 500, Nasdaq rebound as software stocks climb（Yahoo Finance）",
+   "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+  },
+  {
+   "title": "US stocks rise as software leads tech rebound ahead of Fed decision（investingLive）",
+   "url": "https://investinglive.com/stocks/us-stocks-rise-as-software-leads-tech-rebound-ahead-of-fed-decision/"
+  },
+  {
+   "title": "Fed interest rate decision December 2026: Live updates（CNBC）",
+   "url": "https://www.cnbc.com/2026/12/09/fed-rate-decision-december-2026-live-updates.html"
+  },
+  {
+   "title": "Stock Market Today Live, December 9, 2026（StockTitan）",
+   "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-9-2026"
+  },
+  {
+   "title": "美股三大指數 12/9 收盤（FX168）",
+   "url": "https://www.fx168news.com/express/fastnews/1483174"
+  },
+  {
+   "title": "紐約股市三大股指9日漲跌不一（新華社）",
+   "url": "https://k.sina.cn/article_1699432410_654b47da02001yhkc.html"
+  },
+  {
+   "title": "台股開盤漲475.3點（經濟日報）",
+   "url": "https://money.udn.com/money/story/5607/9931188"
+  },
+  {
+   "title": "台股開盤漲475.3點（中央社）",
+   "url": "https://www.cna.com.tw/news/afe/202612100031.aspx"
+  },
+  {
+   "title": "美國11月CPI年增3.7%、月減0.1% 均符合市場預期（Yahoo奇摩股市）",
+   "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8B11%E6%9C%88cpi%E5%B9%B4%E5%A2%9E3-7-%E6%9C%88%E6%B8%9B0-1-%E5%9D%87%E7%AC%A6%E5%90%88%E5%B8%82%E5%A0%B4%E9%A0%90%E6%9C%9F-141704309.html"
+  },
+  {
+   "title": "美國11月CPI年升3.7%符合預期（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6689193"
+  },
+  {
+   "title": "美國11月CPI出爐 通膨3.7%符合預期（ETtoday）",
+   "url": "https://finance.ettoday.net/news/3286855"
+  },
+  {
+   "title": "U.S. CPI fell in November（CoinDesk）",
+   "url": "https://www.coindesk.com/markets/2026/12/10/u-s-cpi-fell-in-november-but-core-inflation-pressures-remained-well-above-fed-s-2-target"
+  },
+  {
+   "title": "三大法人賣超台股74.92億元（中央社）",
+   "url": "https://www.cna.com.tw/news/afe/202612100174.aspx"
+  },
+  {
+   "title": "【台北股市】漲246.83點（Yahoo奇摩股市）",
+   "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E5%8C%97%E8%82%A1%E5%B8%82-%E6%BC%B2246-83%E9%BB%9E-054953129.html"
+  },
+  {
+   "title": "Monthly Retail Trade - Release Schedule（Census）",
+   "url": "https://www.census.gov/retail/release_schedule.html"
+  },
+  {
+   "title": "Forecasting the upcoming week: Another test for the ECB, BoE and BoJ（FXStreet）",
+   "url": "https://fxstreet.com/analysis/forecasting-the-upcoming-week-another-test-for-the-ecb-boe-and-boj-202612111643"
+  },
+  {
+   "title": "What's on tap next week? US retail sales and three big central bank decisions（investingLive）",
+   "url": "https://investinglive.com/news/what-s-on-tap-next-week-us-retail-sales-and-three-big-central-bank-decisions/"
+  },
+  {
+   "title": "台股收漲逾200點 投顧：呈弱勢反彈、市場追價意願低（中央社）",
+   "url": "https://www.cna.com.tw/news/afe/202612140145.aspx"
+  },
+  {
+   "title": "台積電最後一單灌4679張漲40元至2050 台股漲214點險守37K（ETtoday）",
+   "url": "https://finance.ettoday.net/news/3288473"
+  },
+  {
+   "title": "Market Preview: Dec 14-18（FX Broker Trust）",
+   "url": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+  },
+  {
+   "title": "美股盤後：科技股、銀行股雙殺（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6692871"
+  },
+  {
+   "title": "美股收盤／晶片股走弱 道瓊跌近500點（UAnalyze）",
+   "url": "https://uanalyze.com.tw/articles/5450663539"
+  },
+  {
+   "title": "How major US stock indexes fared Monday 12/14/2026（AP／Seattle Times）",
+   "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-monday-12-14-2026/"
+  },
+  {
+   "title": "US Producer Price Index rises 5.7% YoY in November vs. 5.9% expected（FXStreet）",
+   "url": "https://www.fxstreet.com/news/us-producer-price-index-rises-57-yoy-in-november-vs-59-expected-202612151335"
+  },
+  {
+   "title": "U.S. November PPI Rises 5.7%, Below 5.9% Forecast（TokenPost）",
+   "url": "https://www.tokenpost.com/news/investing/75571"
+  },
+  {
+   "title": "科技股領軍 美股反彈收紅（中央社）",
+   "url": "https://www.cna.com.tw/news/afe/202612170013.aspx"
+  },
+  {
+   "title": "美股收盤》科技股反攻（自由財經）",
+   "url": "https://ec.ltn.com.tw/article/breakingnews/5675164"
+  },
+  {
+   "title": "台股強彈1400點 外資反手調節96億（鉅亨網）",
+   "url": "https://news.cnyes.com/news/id/6696646"
+  },
+  {
+   "title": "費半狂飆 台股強彈逾1200點重返38K（聯合新聞網）",
+   "url": "https://udn.com/news/story/7251/9945219"
+  },
+  {
+   "title": "Release Schedule（BEA）",
+   "url": "https://www.bea.gov/news/schedule"
+  },
+  {
+   "title": "NYSE Holidays 2026（Finder）",
+   "url": "https://www.finder.com/stock-trading/nyse-holidays"
+  },
+  {
+   "title": "Stocks close higher a third day: Nasdaq up 1.9%, S&P 500 gains 3.3% on the week（The Company Chronicle）",
+   "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+  },
+  {
+   "title": "Dow rises 600.84 points as stocks close higher for a third straight day（US News America）",
+   "url": "https://usnewsamerica.com/dow-rises-600-84-points-as-stocks-close-higher-for-a-third-straight-day-on-friday/"
+  },
+  {
+   "title": "How major US stock indexes fared Friday 12/18/2026（Seattle Times／AP）",
+   "url": "https://www.seattletimes.com/business/how-major-us-stock-indexes-fared-friday-12-18-2026/"
+  }
+ ],
+ "stories": [
+  {
+   "id": "close-1218",
+   "title": "12/18 美股收盤連 3 漲：標普 500 收 7,301.33、那指收 24,888.18，美光逆風",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/18 美股收盤：連漲第 3 天",
+      "🔥週五美股收完了，先看數字",
+      "📌12/18 那指漲約 1.92%，你有看到嗎？"
+     ],
+     "fact": [
+      "12/18 美股收盤\n• 標普 500 約漲 1.46%，收 7,301.33\n• 那斯達克約漲 1.92%，收 24,888.18\n• 道瓊約漲 1.23%，收 49,574.63",
+      "12/18（週五）三大指數連漲第 3 天，美光同天下跌，拖累晶片股",
+      "道瓊 12/18 漲 600.84 點，收在 49,574.63"
+     ],
+     "take": [
+      "連漲三天不代表安全。\n結論：別追，收工下課",
+      "週末休市，消息會繼續來。\n結論：部位先算好，分享給有緣人",
+      "前面跌很兇，現在漲回來，心態最容易飄。\n結論：規則先行",
+      "你是跟著漲在加碼，還是照計畫？\n結論：先問自己"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/18 美股收盤，連漲三天，吊臂別伸太長",
+      "週五美股收紅，荷重先看一遍",
+      "12/18 那指漲約 1.92%，風勢轉順了嗎？"
+     ],
+     "fact": [
+      "12/18 標普 500 收在 7,301.33，那斯達克收在 24,888.18",
+      "12/18 道瓊收在 49,574.63，是連漲第 3 天",
+      "美光 12/18 下跌，晶片股被拖了一下，大盤整體仍收高"
+     ],
+     "take": [
+      "以前連漲三天我就上頭，現在照規則，你不會我教你",
+      "風小不代表可以超載\n荷重照算",
+      "週末吊車不開工\n消息放一放",
+      "不上頭、不盯盤、不焦慮\n下週再看"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/18 美股收盤🔥",
+      "三大指數連漲第 3 天📈",
+      "那斯達克 12/18 漲約 1.92%😎"
+     ],
+     "fact": [
+      "標普 500 收 7,301.33📈\n那斯達克收 24,888.18🔥\n道瓊收 49,574.63😎",
+      "12/18 連漲第 3 天📅\n美光下跌拖累晶片股📉\n大盤整體收高🧐",
+      "道瓊 12/18 漲 600.84 點👊\n週末休市📅\n下週一 12/21 再開🧐"
+     ],
+     "take": [
+      "我們的策略是漲多不追 照計畫走👊",
+      "週末休市 風險先守好😎",
+      "連漲之後 看量能🧐",
+      "部位大小 維持規則📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族看 12/18 美股收盤，連漲 3 天",
+      "週五美股收紅，新手先別急",
+      "12/18 美股收完，週末可以好好看一下"
+     ],
+     "fact": [
+      "12/18 標普 500 約漲 1.46%，收在 7,301.33",
+      "12/18 那斯達克約漲 1.92%，道瓊約漲 1.23%，連漲第 3 天",
+      "美光 12/18 下跌，不過美股大盤整體收高"
+     ],
+     "take": [
+      "以前玩台股，漲了幾天就想加碼\n後來才懂要先看風險",
+      "新手看到連漲，先問自己計畫是什麼",
+      "上班族不用每天盯\n週末看一次就夠",
+      "漲回來了，你的規則還在嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/18 美股收盤連漲，像冷氣終於不漏水了",
+      "週五美股收紅，計程車先別急著加速",
+      "12/18 美光下跌，我空調工程師先查查原因"
+     ],
+     "fact": [
+      "週五 12/18 標普 500 站上 7,301.33，那指收 24,888.18",
+      "道瓊 12/18 連漲第 3 天，收 49,574.63",
+      "美光 12/18 走弱拖著晶片股，整體大盤仍收紅"
+     ],
+     "take": [
+      "壓縮機剛恢復運轉\n別一下子拉到滿載",
+      "空車慢慢開沒關係\n追著跑最燒油",
+      "爬梯子要綁安全繩\n漲的時候更要綁",
+      "我做過加密和外匯，漲的時候最容易亂來\n你呢？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "week-1221",
+   "title": "下週（12/21 起）聖誕週：12/23 PCE 與 GDP、12/24 提早收盤、12/25 休市",
+   "by": {
+    "hundan": {
+     "open": [
+      "📌週末先看下週日程，12/23 是重頭戲",
+      "🚨下週美股有兩個日子要記：12/23 和 12/24",
+      "🔥12/19 週六，下週聖誕週先抄好重點"
+     ],
+     "fact": [
+      "下週重點\n• 12/23（週三）PCE 物價和 Q3 GDP 第三次估計，台灣時間晚上 9:30\n• 12/24（週四）美股提早收盤\n• 12/25（週五）休市",
+      "12/23 晚上 9:30 公布 11 月 PCE 與 Q3 GDP；12/24 美股提早收盤，12/25 整天休市",
+      "聖誕週美股只剩短週：12/24 提早收，12/25 休市，12/23 有數據"
+     ],
+     "take": [
+      "數據日加提早收盤，量縮價跳最常見。\n結論：部位縮小，收工下課",
+      "假期盤看起來安靜，其實最容易被一根線騙。\n結論：規則先寫好，分享給有緣人",
+      "PCE 是聯準會看的物價指標，先知道日期就不慌。\n結論：不預測，只準備",
+      "聖誕週你要空手過節還是盯盤過節？\n結論：先決定再說"
+     ]
+    },
+    "chen": {
+     "open": [
+      "下週聖誕週，荷重表要先看",
+      "12/23 有數據，支腳先踩穩",
+      "週末先排好下週的吊裝順序"
+     ],
+     "fact": [
+      "12/23（週三）晚上 9:30，美國公布 11 月 PCE 物價與 Q3 GDP 第三次估計",
+      "美股 12/24（週四）提早收盤，12/25（週五）整天休市",
+      "下週美股只有幾個完整交易日，12/23 是數據日"
+     ],
+     "take": [
+      "風大不吊，數據前後的盤我通常不硬碰\n你不會我教你",
+      "以前遇到假期前我會想多做一手，現在照規則\n不上頭、不盯盤、不焦慮",
+      "提早收盤等於工時縮短\n超載最容易發生在趕工的時候",
+      "吊臂放下來過節，也是一種風控"
+     ]
+    },
+    "hao": {
+     "open": [
+      "下週聖誕週日程📅",
+      "12/23 晚上有重頭戲🧐",
+      "週六先把下週排好😎"
+     ],
+     "fact": [
+      "12/23 晚上 9:30 公布 PCE 與 Q3 GDP📅\n12/24 美股提早收盤🧐\n12/25 美股休市😎",
+      "聖誕週三個日期要記📅\n12/23 數據📈\n12/24 提早收 12/25 休市👊",
+      "數據日在週三🧐\n週四提早收盤📅\n週五整天休市😎"
+     ],
+     "take": [
+      "我們的策略是數據前不亂加碼👊",
+      "先排日程 再談部位📅",
+      "假期前把風險算好 過節才安心😎",
+      "節奏跟著規則走 不跟著情緒🧐"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族注意，下週是聖誕週",
+      "12/19 週六，先看下週有什麼日程",
+      "下週有數據又有假期，新手先別慌"
+     ],
+     "fact": [
+      "12/23（週三）台灣時間晚上 9:30 公布美國 11 月 PCE 與 Q3 GDP 第三次估計",
+      "美股 12/24 提早收盤，12/25 聖誕節休市",
+      "聖誕週的美股交易日縮短，12/23 是當週最重要的數據日"
+     ],
+     "take": [
+      "以前玩台股，遇到假期前也會想多做一點\n後來才懂，少做一點比較安心",
+      "上班族不用盯晚上 9:30\n先知道日期就夠了",
+      "轉戰外匯後我學到：數據日前後先看風險\n你會怎麼安排？",
+      "假期週流動性變差，新手先把部位放小，這樣你覺得合理嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "下週聖誕週，冷氣廠和計程車都會比較忙",
+      "週末先看日程，像出車前先查路況",
+      "12/23 有數據，我先把安全繩檢查一遍"
+     ],
+     "fact": [
+      "12/23 晚上 9:30 美國公布 11 月 PCE 與 Q3 GDP 第三次估計",
+      "12/24 美股提早收盤，12/25 休市",
+      "聖誕週美股只有短短幾天，12/23 是數據日"
+     ],
+     "take": [
+      "壓縮機超載會跳電\n假期前硬做也是一樣",
+      "計程車空車慢慢繞沒關係\n不繞路最省油",
+      "爬梯子要綁安全繩\n數據前先把風險綁好",
+      "我做過加密和外匯，載浮載沉過\n你下週有排好規則嗎？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tw-close-1218",
+   "title": "12/18 台股盤中衝到約 39,409 點，收盤只剩漲 170.15 點、收 38,437 點",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/18 台股，盤中衝高、尾盤吐回",
+      "🔥週五台股收盤：千點漲幅只剩一小截",
+      "📌12/18 台股收盤，過程比結果刺激"
+     ],
+     "fact": [
+      "12/18（週五）台股收盤\n• 加權指數漲 170.15 點、約 0.44%\n• 收 38,437 點\n• 盤中最高約 39,409 點，漲幅回吐約 85%",
+      "12/18 台股收在 38,437 點，漲 170.15 點；盤中一度衝到約 39,409 點，尾盤回吐大半",
+      "台積電 12/18 收 2,125 元、漲約 1.67%；外資買超逾 200 億，記憶體與 PCB 材料股重挫"
+     ],
+     "take": [
+      "早盤看起來很美，收盤才算數。\n結論：別被盤中漲幅騙，收工下課",
+      "漲千點變漲百點，中間那段是誰在跑？\n結論：追高前先看尾盤，分享給有緣人",
+      "指數撐住，個股卻重挫，這種盤最傷。\n結論：部位縮小，先守風險",
+      "盤中衝高那一下，你有手癢嗎？\n結論：規則比感覺準"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/18 台股盤中衝高又回頭，像吊臂伸太長被風吹",
+      "週五收盤只漲一百多點，荷重表先看一眼",
+      "台股今天上上下下，支腳先別鬆"
+     ],
+     "fact": [
+      "台股 12/18 盤中最高約 39,409 點，收在 38,437 點，只漲 170.15 點",
+      "12/18 加權指數漲約 0.44%，台積電收 2,125 元、漲約 1.67%，撐住大盤",
+      "12/18 外資買超逾 200 億，但記憶體與 PCB 材料股重挫，指數內部很不平均"
+     ],
+     "take": [
+      "吊臂伸到最高那一下，最容易超載\n收盤才是穩不穩",
+      "以前我看到衝千點就上頭，現在照規則，你不會我教你",
+      "一檔撐盤、其他在掉，這叫重心偏一邊\n荷重先分散",
+      "不上頭、不盯盤、不焦慮\n盤中怎麼跳都先放著"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/18 台股收盤📅",
+      "週五大盤先衝後回🧐",
+      "今天台股收 38,437 點📈"
+     ],
+     "fact": [
+      "加權指數漲 170.15 點📈\n收 38,437 點😎\n盤中最高約 39,409 點🧐",
+      "台積電收 2,125 元漲約 1.67%🔥\n外資買超逾 200 億😎\n記憶體與 PCB 材料股重挫📉",
+      "千點漲幅回吐約 85%🧐\n成交約 1.02 兆📅\n尾盤才見真章👊"
+     ],
+     "take": [
+      "我們的策略是不追盤中的高點👊",
+      "先看收盤 再談下一步😎",
+      "指數漲但族群分歧 部位要分開看🧐",
+      "風險算好 週末安心📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族 12/18 週五，台股收盤你看了嗎",
+      "今天台股先漲後縮，新手別慌",
+      "12/18 台股收盤，提醒轉戰外匯前的自己"
+     ],
+     "fact": [
+      "台股 12/18 收在 38,437 點，上漲 170.15 點，盤中最高約 39,409 點",
+      "12/18 加權指數漲約 0.44%，成交約 1.02 兆；台積電收 2,125 元、漲約 1.67%",
+      "外資 12/18 買超逾 200 億元，記憶體與 PCB 材料股同步重挫"
+     ],
+     "take": [
+      "以前玩台股，看到盤中大漲也會心癢\n後來才學會等收盤",
+      "新手遇到盤中衝高\n先別急著進場，週末再想",
+      "上班族不用盯盤\n收盤後看一次就夠",
+      "指數漲了、你手上的卻跌了，這種落差你想過嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/18 台股收盤，像冷氣開機衝很快、一下就回穩",
+      "週五大盤先衝後縮，計程車先靠邊停",
+      "12/18 台股上去又下來，我空調工程師先查漏"
+     ],
+     "fact": [
+      "台股 12/18 收 38,437 點、漲 170.15 點，盤中最高約 39,409 點",
+      "12/18 台積電收 2,125 元、漲約 1.67%，外資買超逾 200 億",
+      "12/18 記憶體與 PCB 材料股重挫，指數漲幅只剩約 0.44%"
+     ],
+     "take": [
+      "壓縮機剛啟動電流最大\n盤中衝高也一樣，別被嚇到",
+      "空車慢慢開沒關係\n追高才最燒油",
+      "爬梯子要綁安全繩\n盤中再刺激也得守規則",
+      "我做過加密和外匯，被盤中拉高騙過\n你今天有守住自己嗎？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "boj-result-1218",
+   "title": "12/18 日本央行升息一碼至 1.5%，7 比 2 表決、31 年來新高",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨日銀 12/18 開獎：升息了",
+      "🔥12/18 日本央行出手，利率來到 1.5%",
+      "📌週五日銀決議出爐，外匯盤注意"
+     ],
+     "fact": [
+      "12/18（週五）日本央行決議\n• 升息一碼至 1.5%\n• 7 比 2 表決\n• 31 年來新高，12/21 生效",
+      "日本央行 12/18 升息 25 個基點，是今年第 3 次升息；植田表示未來仍會升息，但步調沒預設",
+      "日銀 12/18 升到 1.5%，兩位委員反對；12/21 生效"
+     ],
+     "take": [
+      "預期內的升息，市場反應才是重點。\n結論：外匯單位數縮小，收工下課",
+      "步調沒預設，意思是每次開會都是變數。\n結論：停損先設好，分享給有緣人",
+      "利率往上，日圓盤會一直跳。\n結論：槓桿降一檔",
+      "兩票反對代表什麼，你想過嗎？\n結論：看風向，不看消息"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/18 日銀升息落地，風向轉了，支腳再檢查一次",
+      "週五日本央行放話：還會再升，吊臂別亂伸",
+      "日銀升到 1.5%，荷重表要重算"
+     ],
+     "fact": [
+      "日本央行 12/18 以 7 比 2 表決升息一碼至 1.5%，12/21 生效",
+      "植田 12/18 記者會表示未來仍會升息，但時點與步調沒有預設",
+      "12/18 這次是日銀今年第 3 次升息，利率為 31 年來新高"
+     ],
+     "take": [
+      "風向轉的時候，最容易超載\n荷重算好再動",
+      "以前利率一變我就上頭，現在照規則，你不會我教你",
+      "不確定的風，就是大風\n風大不吊",
+      "不上頭、不盯盤、不焦慮\n公布後的震盪先看戲"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/18 日銀升息落地📅",
+      "日本央行利率來到 1.5%📈",
+      "週五日銀結果出爐🧐"
+     ],
+     "fact": [
+      "日銀 12/18 升息一碼📈\n利率 1.5% 為 31 年新高🔥\n7 比 2 表決，12/21 生效📅",
+      "今年第 3 次升息😎\n植田說還會升🧐\n步調沒預設📅",
+      "兩位委員反對👊\n市場早有預期📈\n日圓走勢看後續🧐"
+     ],
+     "take": [
+      "我們的策略是公布後先觀察 不搶第一秒👊",
+      "預期內的升息 也要看反應😎",
+      "先守部位 再看機會🧐",
+      "下次開會日期先記起來📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族 12/18 週五，日本央行升息了",
+      "轉戰外匯後我最關心日銀，今天結果出來了",
+      "12/18 日銀決議，外匯新手要看這條"
+     ],
+     "fact": [
+      "日本央行 12/18 升息一碼至 1.5%，為 31 年來新高，12/21 生效",
+      "今年日銀第 3 次升息；12/18 表決 7 比 2，植田表示未來仍會升息但沒預設步調",
+      "12/18 日銀決議，兩位委員主張再觀察"
+     ],
+     "take": [
+      "以前玩台股不太看日本央行\n轉外匯後才知道有多重要",
+      "新手遇到利率變動\n先觀察，不急著動",
+      "上班族不用整天盯盤\n晚上看完結果再想",
+      "步調沒預設，你的風險上限設好了嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/18 日銀升息，像冷氣冷媒壓力變了，要重新量",
+      "週五日本央行升息落地，計程車先別繞路",
+      "日銀 1.5%，我空調工程師先看負載"
+     ],
+     "fact": [
+      "日銀 12/18 表決 7 比 2 通過升息，利率到 1.5%，12/21 生效",
+      "12/18 日銀升息，為今年第 3 次，植田說未來仍會升息但沒預設步調",
+      "日銀 12/18 的利率是 31 年來新高，兩位委員反對"
+     ],
+     "take": [
+      "壓力一變，先查漏再開機\n決議後也一樣",
+      "爬梯子要綁安全繩\n利率變動日更不能鬆",
+      "空車慢慢開沒關係\n不亂繞路才省油",
+      "我做過外匯，吃過決議日的虧\n你有照規則嗎？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "mu-1217",
+   "title": "美光 12/17 財報優於預期，但股價盤後與 12/18 盤前下跌，市場擔心記憶體循環",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨美光財報 12/17 出爐：好成績，股價卻跌",
+      "🔥12/17 美光財報優於預期，盤前反而下跌",
+      "📌美光 12/17 財報，利多出盡？"
+     ],
+     "fact": [
+      "美光 12/17 財報\n• 營收、調整後每股盈餘優於預期\n• 盤後與 12/18 盤前股價下跌\n• 市場擔心記憶體景氣循環",
+      "美光 12/17 公布財報，數字優於預期，但股價盤後、12/18 盤前都往下",
+      "12/18 台股記憶體與 PCB 材料股重挫，市場連動美光財報後的股價反應"
+     ],
+     "take": [
+      "好消息跌，才是真的訊號。\n結論：別追，收工下課",
+      "市場看的不是現在，是下一段。\n結論：部位縮，分享給有緣人",
+      "前一天大漲，隔天吐回，很正常。\n結論：風險先算",
+      "財報好你還敢追嗎？\n結論：規則先行"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/17 美光財報好看，股價卻往下，荷重還是要算",
+      "美光財報後股價掉頭，吊臂別伸太長",
+      "12/18 盤前美光下跌，風向有點變"
+     ],
+     "fact": [
+      "美光 12/17 財報營收與調整後每股盈餘優於預期，但盤後股價下跌",
+      "12/18 盤前美光仍下跌，市場擔心記憶體景氣循環",
+      "12/18 台股記憶體與 PCB 材料股重挫，與美光財報後股價反應有關"
+     ],
+     "take": [
+      "貨物再好，荷重超過就是超載\n別硬吊",
+      "以前我看財報好就上頭，現在照規則，你不會我教你",
+      "利多出盡的風最大\n風大不吊",
+      "不上頭、不盯盤、不焦慮\n消息先放一晚"
+     ]
+    },
+    "hao": {
+     "open": [
+      "美光 12/17 財報🧐",
+      "12/17 美光優於預期🔥",
+      "美光財報後股價下跌📉"
+     ],
+     "fact": [
+      "美光 12/17 財報優於預期📈\n盤後與 12/18 盤前股價下跌📉\n市場擔心記憶體循環🧐",
+      "營收與調整後每股盈餘都超預期😎\n股價卻先跌📅\n看後續反應🧐",
+      "12/18 台股記憶體股重挫📉\n連動美光🧐\n部位要分開看👊"
+     ],
+     "take": [
+      "我們的策略是財報後先看反應 不搶👊",
+      "好消息不漲 要留意😎",
+      "先守風險 再看機會🧐",
+      "記憶體族群 單位數縮小📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族看美光 12/17 財報，好成績股價卻跌",
+      "美光財報優於預期，新手別只看數字",
+      "12/17 美光財報，轉戰外匯前的我也會看"
+     ],
+     "fact": [
+      "美光 12/17 財報的營收和調整後每股盈餘都比預期好，盤後股價仍下跌",
+      "12/18 盤前美光依然走低，市場擔心記憶體景氣循環",
+      "12/18 台股的記憶體與 PCB 材料股重挫，市場連動美光"
+     ],
+     "take": [
+      "以前玩台股看財報好就買\n後來才知道市場會反著走",
+      "新手遇到利多股價跌\n先別慌，等看清楚",
+      "上班族不用天天盯\n財報後隔天看一次就好",
+      "數字好、股價跌，你想過原因嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "美光 12/17 財報好，股價卻跌，像冷氣測試數據正常卻還是漏水",
+      "12/17 美光財報，計程車先別急著載客",
+      "12/18 盤前美光下跌，我空調工程師先查漏"
+     ],
+     "fact": [
+      "美光 12/17 交出優於預期的營收與調整後每股盈餘，盤後股價卻下跌",
+      "12/18 盤前美光走低，市場擔心記憶體景氣循環",
+      "台股 12/18 記憶體與 PCB 材料股一起重挫"
+     ],
+     "take": [
+      "壓縮機超載會跳電\n利多出盡一樣要小心",
+      "空車慢慢開沒關係\n追著跑最燒油",
+      "爬梯子要綁安全繩\n財報後波動大更要綁",
+      "我做過加密和外匯，被消息騙過\n你今天有守住嗎？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "close-1217",
+   "title": "12/17 美股大反彈：那指漲約 4.14%，輝達漲約 12%，費半漲逾 8%",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/17 美股暴衝，那指一天漲約 4.14%",
+      "🔥昨晚（12/17）AI 股大反攻，輝達漲約 12%",
+      "📌美股 12/17 收盤，晶片股整個噴出來"
+     ],
+     "fact": [
+      "12/17 美股收盤\n• 那斯達克漲約 4.14%，收 24,420.18\n• 道瓊漲約 2.21%，收 48,973.79\n• 標普 500 漲約 3.19%，收 7,196.60",
+      "費城半導體指數 12/17 大漲逾 8%，站上 10,000 點；輝達收盤約漲 12%",
+      "媒體報導，市場原本怕盧特尼克聽證會冒出更嚴的晶片管制，證詞沒惡化，買盤就湧進來"
+     ],
+     "take": [
+      "跌太深的反彈，來得快也退得快。\n結論：別追，收工下課",
+      "一天漲 4% 的盤，隔天也可能一天跌回去。\n結論：風控先顧好，分享給有緣人",
+      "漲的時候最容易覺得自己很行。\n結論：槓桿不升，部位照規則",
+      "前面跌的你有沒有砍？現在漲的你有沒有追？\n結論：兩邊都別情緒化"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/17 美股大漲，輝達漲約 12%，這風來得又急又猛",
+      "昨晚那指漲約 4.14%，吊臂先別急著伸",
+      "12/17 晶片股暴衝，荷重表我先看一眼"
+     ],
+     "fact": [
+      "12/17 道瓊漲約 2.21%、標普 500 漲約 3.19%、那斯達克漲約 4.14%",
+      "費半 12/17 大漲逾 8%，輝達約漲 12%；媒體報導是聽證會沒有帶來更嚴格的晶片管制消息，買盤回來"
+     ],
+     "take": [
+      "風忽然變小，貨就想往上吊\n但吊臂伸太長，風一轉就超載",
+      "以前大漲日我會上頭追，現在照規則，你不會我教你",
+      "反彈那一下先別動\n支腳穩了再說",
+      "不上頭、不盯盤、不焦慮\n漲多了更要看荷重"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/17 美股大反彈📈",
+      "那指一天漲約 4.14%🔥",
+      "費半 12/17 站上 10,000 點😎"
+     ],
+     "fact": [
+      "道瓊收 48,973.79 漲約 2.21%📈\n標普 500 收 7,196.60 漲約 3.19%🔥\n那斯達克收 24,420.18 漲約 4.14%😎",
+      "輝達約漲 12%🔥\n費半漲逾 8%📈\n聽證會沒有更嚴的晶片管制🧐"
+     ],
+     "take": [
+      "我們的策略 大漲日不追高😎",
+      "反彈再急 我們照規則走👊",
+      "我們的策略 漲了也先看風險上限🧐",
+      "數字很亮眼 部位照算📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族看昨晚（12/17）美股，那指漲約 4.14%",
+      "12/17 美股大反彈，輝達漲約 12%，你昨晚有看到嗎",
+      "轉戰外匯後我才知道，12/17 這種大漲日也要小心"
+     ],
+     "fact": [
+      "12/17 道瓊約漲 2.21%、標普 500 約漲 3.19%、那斯達克約漲 4.14%，費半漲逾 8%",
+      "媒體報導，這次反彈和市場擔心的晶片管制沒有升級有關，輝達當天約漲 12%"
+     ],
+     "take": [
+      "以前玩台股遇到大漲日，我也會手癢，現在先等一天",
+      "新手遇到大漲\n先別急著進場，看清楚再說",
+      "上班族不用天天盯盤\n晚上下班後再看收盤就好",
+      "反彈只是一天的事，你的風險想過了嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/17 美股那指漲約 4.14%，像冷氣重新啟動，先別開到最大",
+      "昨晚輝達漲約 12%，這種路況計程車慢慢開",
+      "12/17 費半漲逾 8%，我空調工程師先查電流"
+     ],
+     "fact": [
+      "12/17 美股收盤，道瓊約漲 2.21%、標普 500 約漲 3.19%、那斯達克約漲 4.14%",
+      "輝達 12/17 約漲 12%，費半漲逾 8%、站上 10,000 點；媒體報導是聽證會沒有帶來更嚴格的晶片管制消息"
+     ],
+     "take": [
+      "壓縮機重啟那瞬間最容易跳電\n反彈日也要留餘裕",
+      "爬梯子要綁安全繩\n行情大好更要綁緊",
+      "空車慢慢開沒關係\n追著跑才最燒油",
+      "我做過兩年加密和外匯，大漲追進去被教過。\n你這次會怎麼做？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "ecb-boe-1217",
+   "title": "12/17 歐洲央行升息一碼、英國央行意外維持利率不變",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/17 歐英央行同一天開獎，結果兩樣",
+      "🔥歐洲央行升息，英國央行卻按兵不動",
+      "📌12/17 兩大央行決議，外匯盤要看"
+     ],
+     "fact": [
+      "12/17 央行決議\n• ECB 升息 25 個基點，存款機制利率升到 2.75%\n• BoE 維持利率 4% 不變，出乎市場預期",
+      "ECB 升息 25 個基點、12/23 生效；英國央行 12/17 沒動，市場原本預期會升"
+     ],
+     "take": [
+      "同一天兩種結果，歐鎊盤會抖。\n結論：外匯單位數先縮，收工下課",
+      "預期落空最傷。\n結論：停損先設好，分享給有緣人",
+      "央行意外的時候，槓桿是最先被點名的。\n結論：風控先於一切",
+      "你的外匯部位，扛得住意外嗎？\n結論：留餘裕"
+     ]
+    },
+    "chen": {
+     "open": [
+      "12/17 歐洲央行升息，英國央行卻沒動，風向亂了",
+      "兩大央行同一天表態，支腳先檢查",
+      "12/17 英國央行意外按住，荷重表看一眼"
+     ],
+     "fact": [
+      "ECB 12/17 升息 25 個基點，存款機制利率升到 2.75%，12/23 生效",
+      "英國央行 12/17 維持利率 4% 不變，出乎市場預期"
+     ],
+     "take": [
+      "預期落空的時候，貨最容易晃\n荷重算好再動",
+      "以前遇到意外我會上頭追，現在照規則，你不會我教你",
+      "風向不明\n風大不吊",
+      "不上頭、不盯盤、不焦慮\n決議日更是"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/17 歐洲央行升息📅",
+      "英國央行 12/17 意外不動🧐",
+      "兩大央行同日開獎📈"
+     ],
+     "fact": [
+      "ECB 升息 25 個基點📅\n存款機制利率 2.75%🧐\n12/23 生效😎",
+      "英國央行維持利率 4%🧐\n市場原本預期會升📈\n結果出乎意料🔥"
+     ],
+     "take": [
+      "我們的策略 意外日不搶第一秒👊",
+      "先看風險 再看機會😎",
+      "預期落空時 我們更守紀律🧐",
+      "部位算好 其他再說📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族看一下 12/17 的歐洲央行和英國央行決議",
+      "轉戰外匯後我才懂，12/17 這種央行意外要特別留意",
+      "英國央行 12/17 沒升息，你的外匯部位有注意嗎"
+     ],
+     "fact": [
+      "歐洲央行 12/17 升息 25 個基點，存款機制利率升到 2.75%",
+      "英國央行 12/17 維持利率 4%，沒有如市場預期升息"
+     ],
+     "take": [
+      "以前玩台股只看大盤，轉外匯才知道央行決議這麼重要",
+      "新手遇到央行意外\n先別急著進場",
+      "上班族不用盯盤\n消息出來後晚上再整理",
+      "預期落空的時候，你的風險想過了嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "12/17 歐洲央行升息，像冷氣加了冷媒要先看壓力",
+      "英國央行 12/17 沒動，計程車先靠邊停",
+      "12/17 兩大央行決議，我空調工程師先看電流"
+     ],
+     "fact": [
+      "歐洲央行 12/17 宣布升息 25 個基點，存款機制利率 2.75%，12/23 生效",
+      "英國央行 12/17 維持利率 4% 不變，和市場預期不同"
+     ],
+     "take": [
+      "預期落空像壓縮機突然跳電\n先別硬接",
+      "爬梯子要綁安全繩\n意外日更不能鬆",
+      "空車慢慢開沒關係\n不繞路才省油",
+      "我做過加密和外匯，意外日衝動被教過。\n你今天有守住規則嗎？"
+     ]
+    }
+   }
+  },
+  {
+   "id": "tw-close-1217",
+   "title": "12/17 台股大漲 1,400.71 點、漲約 3.80%，收 38,267.23 點，外資賣超約 96 億元",
+   "by": {
+    "hundan": {
+     "open": [
+      "🚨12/17 台股大漲 1,400 點，站回 3 萬 8",
+      "🔥週四台股收 38,267 點，漲 1,400.71 點",
+      "📌12/17 台股收盤，前兩天的跌勢一口氣拉回來"
+     ],
+     "fact": [
+      "12/17（週四）收盤\n• 加權指數 38,267.23 點\n• 漲 1,400.71 點、約 3.80%\n• 外資賣超約 96 億元",
+      "媒體報導，12/17 台股連動前一晚（12/16）美股晶片股反彈，台積電領軍",
+      "一天漲 1,400.71 點，收在 38,267.23 點，外資卻是賣超約 96 億元"
+     ],
+     "take": [
+      "漲得兇不代表你能追得兇。\n結論：漲跌都照計畫，收工下課",
+      "外資還在賣，你憑什麼覺得安全？\n結論：部位留餘裕，分享給有緣人",
+      "大漲日最容易手癢加碼。\n結論：槓桿別升，先守風險",
+      "一天漲回來，不等於風險過去了。\n結論：停損線照舊"
+     ]
+    },
+    "chen": {
+     "open": [
+      "台股 12/17 這陣風突然停了，荷重表才回來",
+      "週四台股漲 1,400 點，支腳先別急著收",
+      "12/17 台股收在 38,267 點，貨還是要綁好"
+     ],
+     "fact": [
+      "台股 12/17 收盤上漲約 3.80%，收在 38,267.23 點，外資賣超約 96 億元",
+      "12/17 台股大漲連動前一晚美股晶片股反彈，媒體報導台積電領軍，單日漲 1,400.71 點"
+     ],
+     "take": [
+      "風停了還是先看風向\n別因為一天平靜就超載",
+      "以前大漲我會急著追\n現在照規則，你不會我教你",
+      "貨吊起來前先算荷重\n不上頭、不盯盤、不焦慮",
+      "外資還在賣，地基沒有看起來那麼穩\n吊車不吊沒把握的貨"
+     ]
+    },
+    "hao": {
+     "open": [
+      "12/17 台股大漲 1,400 點📈",
+      "週四收盤 38,267 點😎",
+      "前兩天的跌勢一天拉回來🔥"
+     ],
+     "fact": [
+      "12/17 加權指數收 38,267.23 點📈\n漲幅約 3.80%😎\n外資賣超約 96 億元🧐",
+      "連動前一晚美股晶片股反彈📈\n台積電領軍 單日漲 1,400.71 點🔥"
+     ],
+     "take": [
+      "我們的策略是大漲日不追高👊",
+      "先看風險 再看機會😎",
+      "漲得急不代表漲完 先看收盤🧐",
+      "部位算好 其他再說📅"
+     ],
+     "end": [
+      "專業的事交給專業的人✍️"
+     ]
+    },
+    "weijie": {
+     "open": [
+      "上班族 12/17 週四，台股一開盤就大幅走高",
+      "台股 12/17 大漲 1,400.71 點，你的部位有跟上嗎",
+      "週四台股收在 38,267 點，這兩天的起伏還記得嗎"
+     ],
+     "fact": [
+      "12/17 台股加權指數收盤上漲約 3.80%，收在 38,267.23 點",
+      "12/17 台股外資賣超約 96 億元；媒體報導，這天大漲連動前一晚美股晶片股反彈"
+     ],
+     "take": [
+      "以前玩台股，大漲我也想馬上追\n後來學到先等收盤，再看部位",
+      "新手遇到大漲日\n別急著加碼，也別因為怕錯過而亂買",
+      "上班族不用一直盯盤\n晚上看收盤，想清楚再動",
+      "這陣子大起大落，你的部位有留餘裕嗎？"
+     ]
+    },
+    "bzai": {
+     "open": [
+      "台股 12/17 像壓縮機終於重啟，一下子拉回來很多",
+      "週四台股漲 1,400.71 點，我空調工程師先看電流穩不穩",
+      "12/17 台股收在 38,267 點，計程車先別急著加速"
+     ],
+     "fact": [
+      "台股 12/17 收盤漲約 3.80%，收在 38,267.23 點，外資賣超約 96 億元",
+      "12/17 台股連動前一晚美股晶片股反彈，媒體報導台積電領軍，單日漲 1,400.71 點"
+     ],
+     "take": [
+      "重啟之後要先查漏\n別看到冷氣出風就當沒事",
+      "爬梯子要綁安全繩\n大漲日也一樣不能鬆",
+      "空車慢慢開沒關係\n追著跑才最燒油",
+      "我做過加密和外匯，大漲時衝動被教過\n你這次有守住自己的規則嗎？"
+     ]
+    }
+   }
+  }
+ ]
+}
